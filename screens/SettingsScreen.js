@@ -1,8 +1,8 @@
 // 设置页 — v2.5: 震动开关 + 彩蛋
-import React, { useState, useEffect, useRef } from 'react';
+import React, { useState, useEffect } from 'react';
 import {
   View, Text, StyleSheet, ScrollView, TouchableOpacity,
-  TextInput, Alert, Modal, Image, Dimensions, Vibration,
+  TextInput, Alert, Modal, Image, Dimensions,
 } from 'react-native';
 import { useTheme } from '../lib/theme-context';
 import { RADIUS, RADIUS_SM, RADIUS_XS, FONT } from '../theme';
@@ -27,8 +27,6 @@ export default function SettingsScreen({ navigation }) {
 
   // 彩蛋
   const [eggVisible, setEggVisible] = useState(false);
-  const tapCount = useRef(0);
-  const tapTimer = useRef(null);
 
   useEffect(() => {
     loadConfig();
@@ -61,29 +59,14 @@ export default function SettingsScreen({ navigation }) {
     await setVibrationEnabled(val);
   };
 
-  // 彩蛋触发：连续点标题 5 次
-  const onTitleTap = () => {
-    tapCount.current++;
-    if (tapTimer.current) clearTimeout(tapTimer.current);
-    if (tapCount.current >= 5) {
-      tapCount.current = 0;
-      Vibration.vibrate([30, 50, 30, 50, 200]);
-      setEggVisible(true);
-    } else {
-      tapTimer.current = setTimeout(() => { tapCount.current = 0; }, 1500);
-    }
-  };
-
   const providers = getProviders();
   const providerNames = Object.keys(providers);
 
   return (
     <View style={[styles.container, { backgroundColor: colors.bg }]}>
-      <TouchableOpacity onPress={onTitleTap} activeOpacity={1}>
-        <View style={[styles.header, { backgroundColor: colors.headerBg }]}>
-          <Text style={styles.headerTitle}>设置</Text>
-        </View>
-      </TouchableOpacity>
+      <View style={[styles.header, { backgroundColor: colors.headerBg }]}>
+        <Text style={styles.headerTitle}>设置</Text>
+      </View>
       <ScrollView showsVerticalScrollIndicator={false}>
         {/* 外观 */}
         <View style={[styles.section, { backgroundColor: colors.cardBg, ...shadows }]}>
@@ -174,6 +157,17 @@ export default function SettingsScreen({ navigation }) {
 
           <TouchableOpacity style={[styles.saveBtn, { backgroundColor: colors.primary }]} onPress={saveConfig}>
             <Text style={styles.saveBtnText}>保存 AI 配置</Text>
+          </TouchableOpacity>
+        </View>
+
+        {/* 彩蛋 */}
+        <View style={[styles.section, { backgroundColor: colors.cardBg, ...shadows }]}>
+          <TouchableOpacity
+            style={[styles.eggTrigger, { borderColor: colors.accent }]}
+            onPress={() => setEggVisible(true)}
+          >
+            <Text style={[styles.eggTriggerText, { color: colors.accent }]}>彩蛋</Text>
+            <Text style={[styles.eggTriggerHint, { color: colors.textSecondary }]}>丑橘…不丑…</Text>
           </TouchableOpacity>
         </View>
 
@@ -270,7 +264,13 @@ const styles = StyleSheet.create({
   saveBtnText: { fontSize: FONT.md, fontWeight: '700', color: '#FFF' },
   actionBtn: { padding: 14, borderRadius: RADIUS_SM, borderWidth: 1.5, alignItems: 'center' },
   actionBtnText: { fontSize: FONT.sm, fontWeight: '600' },
-  // 彩蛋
+  // 彩蛋按钮
+  eggTrigger: {
+    padding: 14, borderRadius: RADIUS_SM, borderWidth: 2, alignItems: 'center',
+  },
+  eggTriggerText: { fontSize: FONT.md, fontWeight: '700' },
+  eggTriggerHint: { fontSize: FONT.xs, marginTop: 4 },
+  // 彩蛋弹窗
   eggOverlay: {
     flex: 1, backgroundColor: 'rgba(0,0,0,0.6)',
     justifyContent: 'center', alignItems: 'center',
