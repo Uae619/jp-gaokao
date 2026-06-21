@@ -1,0 +1,2272 @@
+[
+  {
+    "grammar_point": "名",
+    "meaning": "は【名】です    ～是～",
+    "level": "N5",
+    "structure": "",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "日语4/3级文法"
+  },
+  {
+    "grammar_point": "句子",
+    "meaning": "ですか、 【句子】ですか 选择疑问句",
+    "level": "N5",
+    "structure": "",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "日语4/3级文法"
+  },
+  {
+    "grammar_point": "名1",
+    "meaning": "の【名2】表示那个国家或公司产的",
+    "level": "N5",
+    "structure": "",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "日语4/3级文法"
+  },
+  {
+    "grammar_point": "表示时间的名",
+    "meaning": "から【表示时间的名】まで【动】",
+    "level": "N5",
+    "structure": "",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "日语4/3级文法"
+  },
+  {
+    "grammar_point": "表示场所的名",
+    "meaning": "から【动】",
+    "level": "N5",
+    "structure": "",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "日语4/3级文法"
+  },
+  {
+    "grammar_point": "表示人的名",
+    "meaning": "と【动】",
+    "level": "N5",
+    "structure": "",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "日语4/3级文法"
+  },
+  {
+    "grammar_point": "表示交通工具的名",
+    "meaning": "で【动】",
+    "level": "N5",
+    "structure": "",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "日语4/3级文法"
+  },
+  {
+    "grammar_point": "动",
+    "meaning": "ませんか",
+    "level": "N5",
+    "structure": "",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "日语4/3级文法"
+  },
+  {
+    "grammar_point": "表示工具的名",
+    "meaning": "で【动】",
+    "level": "N5",
+    "structure": "",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "日语4/3级文法"
+  },
+  {
+    "grammar_point": "一类形",
+    "meaning": "做谓语时的否定形式 一类形容词做谓语时的否定形式是将词尾的“い”变成“く”再加上“ないです”或“ありません” 高 （たか）く ありません 不贵 注意：いいです的否定形式是“よく ないです”或者“よく ありません” 56、【一类形】做谓语时的过去形式 一类形容词做谓语时的过去形式是将词尾的“い”变成“かった”再加上“です”。其过去形式的否定形式则 把词尾的“い”变成“ く なかったです或”           “ く ありませんでした” 例如：",
+    "level": "N5",
+    "structure": "",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "日语4/3级文法"
+  },
+  {
+    "grammar_point": "〜前に",
+    "meaning": "之前，前面",
+    "level": "N5-N3",
+    "structure": "N+の形 / V+原形",
+    "explanation": "时间空间关系",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜後/〜後で/〜後に",
+    "meaning": "后（に），之后（马上）",
+    "level": "N5-N3",
+    "structure": "N+の形 / V+た形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜てから",
+    "meaning": "之后",
+    "level": "N5-N3",
+    "structure": "V+て形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜時（1)",
+    "meaning": "的时候",
+    "level": "N5-N3",
+    "structure": "N+の形 / ナ形+な形 / イ形+原形 / V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜時(2)",
+    "meaning": "的时候",
+    "level": "N5-N3",
+    "structure": "N+だった / ナ形+だった / イ形+かった / V+た形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜ながら",
+    "meaning": "一边…一边…",
+    "level": "N5-N3",
+    "structure": "V+ます形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "それから",
+    "meaning": "然后，后来，还有",
+    "level": "N5-N3",
+    "structure": "",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜おきに",
+    "meaning": "每隔",
+    "level": "N5-N3",
+    "structure": "N+数量词",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜間/〜間に",
+    "meaning": "时，期间（に）",
+    "level": "N5-N3",
+    "structure": "N+の形 / ナ形+な形 / イ形+原形 / V+原形",
+    "explanation": "期间•期限",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜ないうちに",
+    "meaning": "趁还没…时",
+    "level": "N5-N3",
+    "structure": "V+ない形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜までに",
+    "meaning": "在…之前",
+    "level": "N5-N3",
+    "structure": "N+词干 / V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜から",
+    "meaning": "因为（主观）",
+    "level": "N5-N3",
+    "structure": "N+だ形 / ナ形+だ形 / イ形+原形 / V+原形",
+    "explanation": "原因•理由",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜て/〜で",
+    "meaning": "因为（轻微）",
+    "level": "N5-N3",
+    "structure": "N+で形 / ナ形+で形 / イ形+くて形 / V+て形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜なくて",
+    "meaning": "因为（轻微）",
+    "level": "N5-N3",
+    "structure": "N+で形 / ナ形+で形 / イ形+く形 / V+ない形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜ので",
+    "meaning": "因为（客观）",
+    "level": "N5-N3",
+    "structure": "N+な形 / ナ形+な形 / イ形+原形 / V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜し",
+    "meaning": "（并例、原因例举）",
+    "level": "N5-N3",
+    "structure": "N+だ形 / ナ形+だ形 / イ形+原形 / V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜ため（に）",
+    "meaning": "因为（多消极结果）",
+    "level": "N5-N3",
+    "structure": "N+の形 / ナ形+な形 / イ形+原形 / V+た形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜が",
+    "meaning": "虽然…但是…",
+    "level": "N5-N3",
+    "structure": "N+だ形 / ナ形+だ形 / イ形+原形 / V+原形",
+    "explanation": "逆接",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "しかし",
+    "meaning": "可是，但是，不过",
+    "level": "N5-N3",
+    "structure": "",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜のに",
+    "meaning": "虽然…却（消极，客观）",
+    "level": "N5-N3",
+    "structure": "N+な形 / ナ形+な形 / イ形+原形 / V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "それでは/では",
+    "meaning": "那样的话，那么",
+    "level": "N5-N3",
+    "structure": "",
+    "explanation": "顺接",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜たり〜たりする（1)",
+    "meaning": "又…又…（例举）",
+    "level": "N5-N3",
+    "structure": "N+だった / ナ形+だった / イ形+かった / V+た形",
+    "explanation": "并列",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜たり〜たりする（2)",
+    "meaning": "一会儿…一会儿…（相反例）",
+    "level": "N5-N3",
+    "structure": "N+だった / ナ形+だった / イ形+かった / V+た形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜も〜し、〜も〜",
+    "meaning": "既…又，既…而且",
+    "level": "N5-N3",
+    "structure": "N+词干 / イ形+原形 / V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜も〜も",
+    "meaning": "也，都",
+    "level": "N5-N3",
+    "structure": "N+词干",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜も〜も〜ない",
+    "meaning": "既不，又不",
+    "level": "N5-N3",
+    "structure": "N+词干 / ナ形+词干 / イ形+く形 / V+ます形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜など",
+    "meaning": "等等，等",
+    "level": "N5-N3",
+    "structure": "N+词干",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜もあれば、〜もある",
+    "meaning": "有…也有",
+    "level": "N5-N3",
+    "structure": "N+词干",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜とか〜とか",
+    "meaning": "啦…啦",
+    "level": "N5-N3",
+    "structure": "N+词干 / イ形+原形 / V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜たことがある/〜たことがない",
+    "meaning": "过，曾经…过",
+    "level": "N5-N3",
+    "structure": "ナ形+だった / V+た形",
+    "explanation": "经历",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜ことがある/〜ないことがある",
+    "meaning": "有时，偶尔",
+    "level": "N5-N3",
+    "structure": "ナ形+な形 / イ形+词干 / V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜てください",
+    "meaning": "请",
+    "level": "N5-N3",
+    "structure": "V+て形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜ないでください",
+    "meaning": "请不要",
+    "level": "N5-N3",
+    "structure": "V+ない形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜をぐださいませんか/〜てくださいませんか",
+    "meaning": "能否，可否",
+    "level": "N5-N3",
+    "structure": "N+词干 / V+て形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜をください",
+    "meaning": "请给我，请把…给我",
+    "level": "N5-N3",
+    "structure": "N+词干",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "お〜ください",
+    "meaning": "请",
+    "level": "N5-N3",
+    "structure": "N+ごサ词干 / V+ます形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜（さ）せてください",
+    "meaning": "请让我",
+    "level": "N5-N3",
+    "structure": "V+使役形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜てくれ",
+    "meaning": "（命令对方做某事）",
+    "level": "N5-N3",
+    "structure": "V+て形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜なさい",
+    "meaning": "请",
+    "level": "N5-N3",
+    "structure": "V+ます形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "命令形",
+    "meaning": "强硬命令（男性间）",
+    "level": "N5-N3",
+    "structure": "V+命令形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜る•な",
+    "meaning": "不要，别（男性用）",
+    "level": "N5-N3",
+    "structure": "V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜がほしい",
+    "meaning": "想要（第一人称）",
+    "level": "N5-N3",
+    "structure": "N+词干",
+    "explanation": "愿望",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜たい",
+    "meaning": "想（第一人称）",
+    "level": "N5-N3",
+    "structure": "V+ます形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜がる",
+    "meaning": "想（第三人称）",
+    "level": "N5-N3",
+    "structure": "N+词干 / ナ形+词干 / イ形+词干 / V+ます形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜てほしい/〜ないでほしい",
+    "meaning": "希望（他人做某事）、",
+    "level": "N5-N3",
+    "structure": "V+て/ない形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜といい/〜たらいい/〜ばいい/〜ならいい",
+    "meaning": "…就好了",
+    "level": "N5-N3",
+    "structure": "N+だ形 / ナ形+だ形 / イ形+原形 / V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜に(行く等移动动词）",
+    "meaning": "去等...（…へ…に）",
+    "level": "N5-N3",
+    "structure": "N+サ词干 / V+ます形",
+    "explanation": "目的",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜るのに（不常用）",
+    "meaning": "为了，对",
+    "level": "N5-N3",
+    "structure": "V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜ために",
+    "meaning": "为了",
+    "level": "N5-N3",
+    "structure": "N+の形 / V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜のため（に）",
+    "meaning": "为（了）",
+    "level": "N5-N3",
+    "structure": "N+人物/团体",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜るように/〜ないように",
+    "meaning": "为了",
+    "level": "N5-N3",
+    "structure": "V+原/ない形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜くなる/〜になる（客观）",
+    "meaning": "成为，变成",
+    "level": "N5-N3",
+    "structure": "N+に / ナ形+に / イ形+く形",
+    "explanation": "变化",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜くする/〜にする（主观）",
+    "meaning": "（选择，决定，变化等...）",
+    "level": "N5-N3",
+    "structure": "N+に / ナ形+に / イ形+く形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜るようになる/〜ないようになる/〜なくなる",
+    "meaning": "变得",
+    "level": "N5-N3",
+    "structure": "V+原/ない形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜てくる",
+    "meaning": "来（从远到近变化）",
+    "level": "N5-N3",
+    "structure": "V+て形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜ていく",
+    "meaning": "去（从近到沅变化）",
+    "level": "N5-N3",
+    "structure": "V+て形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜ている（1)",
+    "meaning": "正在进行中（他动）",
+    "level": "N5-N3",
+    "structure": "V+て形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜ている（2)",
+    "meaning": "持续某状态（自动）",
+    "level": "N5-N3",
+    "structure": "V+て形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜てある",
+    "meaning": "完成某动作（他动）",
+    "level": "N5-N3",
+    "structure": "V+て形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜そうだ（1)",
+    "meaning": "好像，似乎",
+    "level": "N5-N3",
+    "structure": "ナ形+词干 / イ形+词干 / V+ます形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜そうだ(2)",
+    "meaning": "眼看就要，将要",
+    "level": "N5-N3",
+    "structure": "V+ます形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜がする（感觉、感受词）",
+    "meaning": "（觉得）",
+    "level": "N5-N3",
+    "structure": "N+词干",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜をしている（1)",
+    "meaning": "担任/做（某职业等）",
+    "level": "N5-N3",
+    "structure": "N+词干",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜をしている（2)",
+    "meaning": "穿着，戴着等",
+    "level": "N5-N3",
+    "structure": "N+词干",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜をしている（3)",
+    "meaning": "（呈现某状态等…）",
+    "level": "N5-N3",
+    "structure": "N+词干",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜は〜が",
+    "meaning": "属于前项的后项具有某性质、状态...",
+    "level": "N5-N3",
+    "structure": "N+词干",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜まま/〜ままを/〜ままだ",
+    "meaning": "（保持原状）",
+    "level": "N5-N3",
+    "structure": "N+の形 / ナ形+な形 / イ形+原形 / V+た形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜ないで",
+    "meaning": "没有（不）…就…",
+    "level": "N5-N3",
+    "structure": "V+ない形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜くらい/〜ぐらい",
+    "meaning": "大约，左右",
+    "level": "N5-N3",
+    "structure": "N+数量词",
+    "explanation": "概数",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "数量词ほど",
+    "meaning": "将近，左右",
+    "level": "N5-N3",
+    "structure": "N+数量词",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "数量词ばかり",
+    "meaning": "大概，左右",
+    "level": "N5-N3",
+    "structure": "N+数量词",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "そして/そうして",
+    "meaning": "并且，而且",
+    "level": "N5-N3",
+    "structure": "",
+    "explanation": "添加",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜だけでなく〜も/〜ばかりでなく〜も",
+    "meaning": "不仅…也…",
+    "level": "N5-N3",
+    "structure": "N+词干 / ナ形+词干 / イ形+原形 / V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "それに",
+    "meaning": "还有，而且，又",
+    "level": "N5-N3",
+    "structure": "",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "その上",
+    "meaning": "而且，加上",
+    "level": "N5-N3",
+    "structure": "",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "あまり〜ない/あんまり〜ない",
+    "meaning": "不太",
+    "level": "N5-N3",
+    "structure": "ナ形+では / イ形+く形 / V+ない形",
+    "explanation": "否定",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜はめったに〜ない",
+    "meaning": "很少",
+    "level": "N5-N3",
+    "structure": "N+词干 / V+ない形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "べつに〜ない",
+    "meaning": "并不",
+    "level": "N5-N3",
+    "structure": "N+词干＋助词 / ナ形+では / イ形+く形 / V+ない形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "ほとんど〜ない",
+    "meaning": "几乎不",
+    "level": "N5-N3",
+    "structure": "V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "けっして〜ない",
+    "meaning": "决不",
+    "level": "N5-N3",
+    "structure": "N+词干＋では / イ形+く形 / V+ない形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "ちっとも〜ない",
+    "meaning": "一点也不",
+    "level": "N5-N3",
+    "structure": "イ形+く形 / V+ない形",
+    "explanation": "全面否定",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "少しも〜ない",
+    "meaning": "一点都不",
+    "level": "N5-N3",
+    "structure": "イ形+く形 / V+ない形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "ぜんぜん〜ない",
+    "meaning": "根本不，完全不，一点都不",
+    "level": "N5-N3",
+    "structure": "イ形+く形 / V+ない形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "まったく〜ない",
+    "meaning": "一点也不，根本不",
+    "level": "N5-N3",
+    "structure": "イ形+く形 / V+ない形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "疑问词も",
+    "meaning": "都",
+    "level": "N5-N3",
+    "structure": "N+疑＋助词",
+    "explanation": "全面肯定",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "疑问词でも（肯定）",
+    "meaning": "都",
+    "level": "N5-N3",
+    "structure": "N+疑问词",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜か、それとも〜か",
+    "meaning": "是…还是…（句子+）",
+    "level": "N5-N3",
+    "structure": "",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜は〜より",
+    "meaning": "比（与より前项比）",
+    "level": "N5-N3",
+    "structure": "N+词干 / V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜より〜ほうが",
+    "meaning": "比起…更…",
+    "level": "N5-N3",
+    "structure": "N+词干 / V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜（中)で〜がいちばん",
+    "meaning": "（某范围中）最…",
+    "level": "N5-N3",
+    "structure": "N+词干",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜と〜と〜どちらが",
+    "meaning": "…和…，选哪个",
+    "level": "N5-N3",
+    "structure": "N+词干",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜は〜ほど〜ない",
+    "meaning": "不如…，不像…",
+    "level": "N5-N3",
+    "structure": "N+词干 / V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "それほど〜ない",
+    "meaning": "并不那么（没那种程度）",
+    "level": "N5-N3",
+    "structure": "",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜は〜が、〜は",
+    "meaning": "虽然…但是…",
+    "level": "N5-N3",
+    "structure": "",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜すぎる",
+    "meaning": "过于，太过",
+    "level": "N5-N3",
+    "structure": "N+词干 / ナ形+词干 / イ形+原形 / V+ます形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜かどうか",
+    "meaning": "是否，XX不XX",
+    "level": "N5-N3",
+    "structure": "N+词干 / ナ形+词干 / イ形+原形 / V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜か〜ないか",
+    "meaning": "是不是（同上)",
+    "level": "N5-N3",
+    "structure": "N+词干 / ナ形+词干 / イ形+原形 / V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜として/〜としての/〜といたしましては",
+    "meaning": "作为，以…身份",
+    "level": "N5-N3",
+    "structure": "N+词干",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜はじめる",
+    "meaning": "开始",
+    "level": "N5-N3",
+    "structure": "V+ます形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜つづける",
+    "meaning": "连续",
+    "level": "N5-N3",
+    "structure": "V+ます形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜おわる",
+    "meaning": "…完/结束",
+    "level": "N5-N3",
+    "structure": "V+ます形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜だす",
+    "meaning": "...起来",
+    "level": "N5-N3",
+    "structure": "V+ます形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜るところだ",
+    "meaning": "正要",
+    "level": "N5-N3",
+    "structure": "V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜ているところだ",
+    "meaning": "真在",
+    "level": "N5-N3",
+    "structure": "V+て形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜たところだ",
+    "meaning": "刚…",
+    "level": "N5-N3",
+    "structure": "V+た形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜たばかりだ",
+    "meaning": "刚刚…",
+    "level": "N5-N3",
+    "structure": "V+た形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜ることができる/〜ができる",
+    "meaning": "能，会",
+    "level": "N5-N3",
+    "structure": "N+が / V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜（ら）れる",
+    "meaning": "能，可以",
+    "level": "N5-N3",
+    "structure": "V+可能形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "带有可能含义的自动词",
+    "meaning": "見える、聞こえる、分る、入る、要る等…",
+    "level": "N5-N3",
+    "structure": "",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "自发",
+    "meaning": "不由得（思う、感じる等）",
+    "level": "N5-N3",
+    "structure": "V+被动形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜やすい/〜にくい",
+    "meaning": "容易/难",
+    "level": "N5-N3",
+    "structure": "V+ます形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜でしよう/〜だろう（1)（降调）",
+    "meaning": "…吧，大概…",
+    "level": "N5-N3",
+    "structure": "N+词干 / ナ形+词干 / イ形+原形 / V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜でしよう/〜だろう（2)",
+    "meaning": "…吧（升调，确认）",
+    "level": "N5-N3",
+    "structure": "N+词干 / ナ形+词干 / イ形+原形 / V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "きっと",
+    "meaning": "一定",
+    "level": "N5-N3",
+    "structure": "",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "たぶん〜だろう",
+    "meaning": "大概…吧，也许…吧",
+    "level": "N5-N3",
+    "structure": "N+词干 / ナ形+词干 / V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "おそらく〜だろう",
+    "meaning": "恐怕，大概",
+    "level": "N5-N3",
+    "structure": "N+词干 / ナ形+词干 / V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜だろうか /〜でしようか",
+    "meaning": "…吗？",
+    "level": "N5-N3",
+    "structure": "N+词干 / ナ形+词干 / イ形+原形 / V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜かもしれない",
+    "meaning": "也许，或许",
+    "level": "N5-N3",
+    "structure": "N+词干 / ナ形+词干 / イ形+原形 / V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜かもわからない",
+    "meaning": "也许，有可能",
+    "level": "N5-N3",
+    "structure": "N+词干 / ナ形+词干 / イ形+原形 / V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜はずだ（1)",
+    "meaning": "按理…应该",
+    "level": "N5-N3",
+    "structure": "N+の形 / ナ形+な形 / イ形+原形 / V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜はずだ(2)",
+    "meaning": "怪不得",
+    "level": "N5-N3",
+    "structure": "N+の形 / ナ形+な形 / イ形+原形 / V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜ようだ",
+    "meaning": "好像，似乎",
+    "level": "N5-N3",
+    "structure": "N+の形 / ナ形+な形 / イ形+原形 / V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜らしい",
+    "meaning": "好像（可能性最高）",
+    "level": "N5-N3",
+    "structure": "ナ形+词干 / イ形+原形 / V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜はずがない",
+    "meaning": "不可能",
+    "level": "N5-N3",
+    "structure": "N+の形 / ナ形+な形 / イ形+原形 / V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜そうだ",
+    "meaning": "听说，据说",
+    "level": "N5-N3",
+    "structure": "N+词干 / ナ形+词干 / イ形+原形 / V+原形",
+    "explanation": "传闻",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜によると〜そうだ/〜によれば〜そうだ",
+    "meaning": "听说，根据",
+    "level": "N5-N3",
+    "structure": "N+词干",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜という〜",
+    "meaning": "叫做，称为",
+    "level": "N5-N3",
+    "structure": "N+词干",
+    "explanation": "引用•说明",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜「…」と/〜と",
+    "meaning": "间接/直接引用",
+    "level": "N5-N3",
+    "structure": "",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜ように（と）",
+    "meaning": "间接引用",
+    "level": "N5-N3",
+    "structure": "V+原形･ない",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "禁止形と/命令形と",
+    "meaning": "间接引用",
+    "level": "N5-N3",
+    "structure": "V+ない･命令",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜のだ",
+    "meaning": "解释，说明，强调，原因，理由，希望等",
+    "level": "N5-N3",
+    "structure": "N+な形 / ナ形+な形 / イ形+原形 / V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜のは〜だ",
+    "meaning": "是，之所以...是因为…（后项说明前项）",
+    "level": "N5-N3",
+    "structure": "N+な形 / ナ形+な形 / イ形+原形 / V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜ないか/〜ませんか",
+    "meaning": "不…吗？",
+    "level": "N5-N3",
+    "structure": "V+ない形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜よう/〜ましよう（1)",
+    "meaning": "…吧！（主动提出做某事）",
+    "level": "N5-N3",
+    "structure": "V+意志/ます形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜よう/ましよう（2)",
+    "meaning": "…吧！（邀请、呼吁）",
+    "level": "N5-N3",
+    "structure": "V+意志/ます形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜ようか/〜ましようか",
+    "meaning": "…吧！一起…好吗？",
+    "level": "N5-N3",
+    "structure": "V+意志/ます形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜るほうがいい/〜たほうがいい/〜ないほうがいい",
+    "meaning": "最好是…，还是…的好，建议…",
+    "level": "N5-N3",
+    "structure": "N+の形 / ナ形+な形 / イ形+原形 / V+原形等",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜といい/〜ばいい/〜たらいい",
+    "meaning": "就行，就可以",
+    "level": "N5-N3",
+    "structure": "V+原形等",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜たらいいか/〜ばいいか",
+    "meaning": "怎么…好呢？",
+    "level": "N5-N3",
+    "structure": "V+た/ば形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜たらどうか",
+    "meaning": "…怎么样",
+    "level": "N5-N3",
+    "structure": "V+た形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜ずつ",
+    "meaning": "每，各",
+    "level": "N5-N3",
+    "structure": "N+数量词",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜だけ",
+    "meaning": "只",
+    "level": "N5-N3",
+    "structure": "N+词干",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "数量词だけ",
+    "meaning": "只，仅",
+    "level": "N5-N3",
+    "structure": "N+数量词",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜しか〜ない",
+    "meaning": "只，仅",
+    "level": "N5-N3",
+    "structure": "N+词干",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜ばかり（反复）",
+    "meaning": "光，净是，总是，老是",
+    "level": "N5-N3",
+    "structure": "N+词干",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜ばかりだ",
+    "meaning": "越来越，愈加",
+    "level": "N5-N3",
+    "structure": "V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜てばかりいる",
+    "meaning": "总是，老是，光是",
+    "level": "N5-N3",
+    "structure": "V+て形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜きり（范围）",
+    "meaning": "只，仅",
+    "level": "N5-N3",
+    "structure": "N+词干",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜たびに",
+    "meaning": "每…都（每次做前项都会产生后项）",
+    "level": "N5-N3",
+    "structure": "N+の形 / V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜ては〜ては",
+    "meaning": "又…又…",
+    "level": "N5-N3",
+    "structure": "V+て形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "すると",
+    "meaning": "于是",
+    "level": "N5-N3",
+    "structure": "",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜について/〜についての/〜については",
+    "meaning": "关于",
+    "level": "N5-N3",
+    "structure": "N+词干",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜てもいい/〜てもかまわない/〜でもいい/〜でもかまわない(1)",
+    "meaning": "可以",
+    "level": "N5-N3",
+    "structure": "N+で形 / ナ形+で形 / イ形+くて形 / V+て形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜てはいけない/〜ではいけない",
+    "meaning": "禁止，不许，不能",
+    "level": "N5-N3",
+    "structure": "N+で形 / ナ形+で形 / イ形+く形 / V+て形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜なければならない/〜なけれ ばいけない/〜なくてはならない/〜なくてはいけない",
+    "meaning": "应该，必须",
+    "level": "N5-N3",
+    "structure": "N+で形 / ナ形+で形 / イ形+く形 / V+ない形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜なければ だめだ/〜なくてはだめだ",
+    "meaning": "必须，应该",
+    "level": "N5-N3",
+    "structure": "N+で形 / ナ形+で形 / イ形+く形 / V+ない形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜なくてもいい/〜なくてもかま わない（1)",
+    "meaning": "不…也可以/也没关系",
+    "level": "N5-N3",
+    "structure": "N+で形 / ナ形+で形 / イ形+く形 / V+ない形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜なくてもいい/〜なくてもかまわない（2)",
+    "meaning": "没有必要",
+    "level": "N5-N3",
+    "structure": "N+で形 / ナ形+で形 / イ形+く形 / V+ない形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜ようだ/〜ような/〜ように（1)",
+    "meaning": "好像，似乎",
+    "level": "N5-N3",
+    "structure": "N+の形 / イ形+原形 / V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "まるで〜ようだ/まるで〜みたいだ",
+    "meaning": "宛如/好像…一样",
+    "level": "N5-N3",
+    "structure": "N+の形/词干",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜ような/〜ように（2)",
+    "meaning": "像…那样",
+    "level": "N5-N3",
+    "structure": "N+の形 / イ形+原形 / V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜でも",
+    "meaning": "什么的，之类的（例举）",
+    "level": "N5-N3",
+    "structure": "N+词干",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜とは限らない",
+    "meaning": "不一定，不见得",
+    "level": "N5-N3",
+    "structure": "N+词干 / ナ形+词干 / イ形+原形 / V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜よう",
+    "meaning": "（说话人想做某事）",
+    "level": "N5-N3",
+    "structure": "V+意志形",
+    "explanation": "意志",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜ようと思う",
+    "meaning": "想…",
+    "level": "N5-N3",
+    "structure": "V+意志形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜つもりだ/ないつもりだ",
+    "meaning": "打算，准备",
+    "level": "N5-N3",
+    "structure": "V+原･ない形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜たつもりで",
+    "meaning": "就算，当做，权当",
+    "level": "N5-N3",
+    "structure": "V+た形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜ようにする/〜ないようにする",
+    "meaning": "争取做到，努力使…",
+    "level": "N5-N3",
+    "structure": "V+原･ない形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜ようとする",
+    "meaning": "刚要，正要",
+    "level": "N5-N3",
+    "structure": "V+意志形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜ようとしない",
+    "meaning": "不想，不愿",
+    "level": "N5-N3",
+    "structure": "V+意志形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "かならず",
+    "meaning": "一定",
+    "level": "N5-N3",
+    "structure": "",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜になる/〜ることになる/〜ないことになる",
+    "meaning": "决定（集体、团队等）",
+    "level": "N5-N3",
+    "structure": "N+词干 / V+原･ない形",
+    "explanation": "决定",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜にする/〜ることにする/〜ないことにする",
+    "meaning": "决定（个人，自身）",
+    "level": "N5-N3",
+    "structure": "N+词干 / V+原･ない形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜ることになっている",
+    "meaning": "（规定，惯例等）",
+    "level": "N5-N3",
+    "structure": "V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜てしまう（1)",
+    "meaning": "完了，了（心理强调）",
+    "level": "N5-N3",
+    "structure": "V+て形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜てしまう（2)",
+    "meaning": "（带有后悔，遗憾的心情）",
+    "level": "N5-N3",
+    "structure": "V+て形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜ておく （とく）",
+    "meaning": "事先，事前",
+    "level": "N5-N3",
+    "structure": "V+て形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜ないでおく",
+    "meaning": "不要，别（要保持原状）",
+    "level": "N5-N3",
+    "structure": "V+ない形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜てみる",
+    "meaning": "试，尝试",
+    "level": "N5-N3",
+    "structure": "V+て形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜（さ）せる（1)",
+    "meaning": "使，让，叫（上叫下做）",
+    "level": "N5-N3",
+    "structure": "V+使役形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜（さ）せる（2)",
+    "meaning": "使，让（允许他人做）",
+    "level": "N5-N3",
+    "structure": "V+使役形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜（さ）せる（3)",
+    "meaning": "使，让（因使动主体导致后项结果）",
+    "level": "N5-N3",
+    "structure": "V+使役形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜させてあげる",
+    "meaning": "让，允许（许可，放任）",
+    "level": "N5-N3",
+    "structure": "V+使役形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜（さ）せてもらえますか/〜（さ）せていただけますか/ 〜（さ）せてぐれますか/〜（さ）せてくださいますか",
+    "meaning": "请让我/请允许我…",
+    "level": "N5-N3",
+    "structure": "V+使役形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜に〜をあげる/〜に〜をさしあげる/〜に〜をやる",
+    "meaning": "给",
+    "level": "N5-N3",
+    "structure": "N+词干",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜に/から〜をもらう/〜に/から〜をいただく",
+    "meaning": "得到，送给",
+    "level": "N5-N3",
+    "structure": "N+词干",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜が〜をくれる/〜が〜をくださる",
+    "meaning": "给（我方）",
+    "level": "N5-N3",
+    "structure": "N+词干",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜に〜を〜てあげる/〜に〜を〜てさしあげる/〜に〜を〜てやる",
+    "meaning": "给（说话人为他人做某事）",
+    "level": "N5-N3",
+    "structure": "N+词干 / V+て形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜に〜を〜てもらう/〜に〜を〜ていただく",
+    "meaning": "请…给，让…给（接受他人为自己做的动作）",
+    "level": "N5-N3",
+    "structure": "N+词干 / V+て形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜てくれる/〜てくださる",
+    "meaning": "（他人积极为说话人做某事，或请他人为自己做某事）",
+    "level": "N5-N3",
+    "structure": "V+て形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜てよかった",
+    "meaning": "…值得，幸好…",
+    "level": "N5-N3",
+    "structure": "V+て形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜さえ（も）/〜でさえ",
+    "meaning": "就连…都…",
+    "level": "N5-N3",
+    "structure": "N+词干",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜さえ（も）〜ない",
+    "meaning": "连…都…",
+    "level": "N5-N3",
+    "structure": "N+词干",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜も〜ない",
+    "meaning": "连…都…",
+    "level": "N5-N3",
+    "structure": "N+词干",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "数量词も",
+    "meaning": "竟（强调数量多）",
+    "level": "N5-N3",
+    "structure": "N+数量词",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "数量词も〜ない",
+    "meaning": "连…都不…",
+    "level": "N5-N3",
+    "structure": "N+数量词",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜すら〜ない/〜ですら〜ない",
+    "meaning": "连…都…",
+    "level": "N5-N3",
+    "structure": "N+词干",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜まで",
+    "meaning": "甚至连…都…",
+    "level": "N5-N3",
+    "structure": "N+词干",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜たら（1)",
+    "meaning": "…的话",
+    "level": "N5-N3",
+    "structure": "N+だった / ナ形+だった / イ形+かった / V+た形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜ば〜なら（ば）",
+    "meaning": "如果…就…（一般条件），一旦…就…（确定条件），如果…的话，就（假定条件）",
+    "level": "N5-N3",
+    "structure": "N+词干 / ナ形+词干 / イ形+ければ / V+原/ば形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜と",
+    "meaning": "一…就…",
+    "level": "N5-N3",
+    "structure": "N+だ形 / ナ形+だ形 / イ形+词干 / V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜たら（2)",
+    "meaning": "…之后，后",
+    "level": "N5-N3",
+    "structure": "V+た形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜ても/〜でも",
+    "meaning": "即使…也…",
+    "level": "N5-N3",
+    "structure": "N+で形 / ナ形+で形 / イ形+くて形 / V+て形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜なら",
+    "meaning": "...的话",
+    "level": "N5-N3",
+    "structure": "N+词干 / ナ形+词干 / イ形+原形 / V+原形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜が〜（ら）れる（1)",
+    "meaning": "被…",
+    "level": "N5-N3",
+    "structure": "N+词干 / V+被动形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜が〜に〜（ら）れる（2)",
+    "meaning": "被，受到（叙述主语）",
+    "level": "N5-N3",
+    "structure": "N+词干 / V+被动形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜が〜に〜を〜（ら）れる⑶",
+    "meaning": "被（主语因他人的行为造成麻烦，受害等）",
+    "level": "N5-N3",
+    "structure": "N+词干 / V+被动形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜が〜に〜（ら）れる⑷",
+    "meaning": "被（间接对主语造成损害、伤害、为难等）",
+    "level": "N5-N3",
+    "structure": "N+词干 / V+被动形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "〜が〜に（さ）せられる",
+    "meaning": "强迫，被逼",
+    "level": "N5-N3",
+    "structure": "N+词干 / V+使役被动形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "尊他动词",
+    "meaning": "对行为尊敬",
+    "level": "N5-N3",
+    "structure": "",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "お〜になる/ご〜になる",
+    "meaning": "尊称，与ます体相近",
+    "level": "N5-N3",
+    "structure": "N+サ词干 / V+ます形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "（ら）れる",
+    "meaning": "对对方行为尊敬",
+    "level": "N5-N3",
+    "structure": "V+敬语形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "自谦动词",
+    "meaning": "自谦间接提高对方地位",
+    "level": "N5-N3",
+    "structure": "",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "お/ご〜するお/ご〜いたす",
+    "meaning": "自谦",
+    "level": "N5-N3",
+    "structure": "N+ごサ词干 / V+ます形",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "礼貌语",
+    "meaning": "表郑重，如ございます",
+    "level": "N5-N3",
+    "structure": "",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "お/ご〜",
+    "meaning": "接头词，表尊敬、礼貌",
+    "level": "N5-N3",
+    "structure": "",
+    "explanation": "",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  },
+  {
+    "grammar_point": "お〜です/ご〜です",
+    "meaning": "对对方或第三者尊敬",
+    "level": "N5-N3",
+    "structure": "N+ごサ词干 / V+ます形",
+    "explanation": "稍弱",
+    "examples": [],
+    "cn_name": "",
+    "source": "N5-N3常考句型220句"
+  }
+]

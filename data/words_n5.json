@@ -1,0 +1,9838 @@
+[
+  {
+    "word": "食べる",
+    "kana": "たべる",
+    "meaning": "吃",
+    "level": "N5",
+    "part_of_speech": "二类动词（一段）",
+    "examples": [
+      {
+        "jp": "私は毎日朝ごはんを食べます。",
+        "cn": "我每天吃早饭。"
+      },
+      {
+        "jp": "昨日、友達とラーメンを食べました。",
+        "cn": "昨天和朋友吃了拉面。"
+      }
+    ],
+    "memory_tip": "「食」联想到食堂吃饭",
+    "collocations": [
+      "ご飯を食べる",
+      "食事を食べる"
+    ]
+  },
+  {
+    "word": "飲む",
+    "kana": "のむ",
+    "meaning": "喝",
+    "level": "N5",
+    "part_of_speech": "一类动词（五段）",
+    "examples": [
+      {
+        "jp": "水を飲みたいです。",
+        "cn": "我想喝水。"
+      },
+      {
+        "jp": "毎朝コーヒーを飲みます。",
+        "cn": "每天早上喝咖啡。"
+      }
+    ],
+    "memory_tip": "「飲」左边是食，右边是欠，缺食物就喝",
+    "collocations": [
+      "水を飲む",
+      "薬を飲む"
+    ]
+  },
+  {
+    "word": "行く",
+    "kana": "いく",
+    "meaning": "去",
+    "level": "N5",
+    "part_of_speech": "一类动词（五段）",
+    "examples": [
+      {
+        "jp": "学校へ行きます。",
+        "cn": "去学校。"
+      },
+      {
+        "jp": "明日、デパートに行きませんか。",
+        "cn": "明天不去百货商店吗？"
+      }
+    ],
+    "memory_tip": "方向へ＋行く",
+    "collocations": [
+      "学校へ行く",
+      "買い物に行く"
+    ]
+  },
+  {
+    "word": "来る",
+    "kana": "くる",
+    "meaning": "来",
+    "level": "N5",
+    "part_of_speech": "三类动词（カ变）",
+    "examples": [
+      {
+        "jp": "先生が教室に来ました。",
+        "cn": "老师来了教室。"
+      },
+      {
+        "jp": "日本から友達が来ます。",
+        "cn": "朋友从日本来。"
+      }
+    ],
+    "memory_tip": "カ变动词，不规则变化",
+    "collocations": [
+      "学校に来る",
+      "手紙が来る"
+    ]
+  },
+  {
+    "word": "する",
+    "kana": "する",
+    "meaning": "做、干",
+    "level": "N5",
+    "part_of_speech": "三类动词（サ变）",
+    "examples": [
+      {
+        "jp": "宿題をしました。",
+        "cn": "做了作业。"
+      },
+      {
+        "jp": "明日、何をしますか。",
+        "cn": "明天做什么？"
+      }
+    ],
+    "memory_tip": "最常用的动词",
+    "collocations": [
+      "勉強する",
+      "電話する"
+    ]
+  },
+  {
+    "word": "見る",
+    "kana": "みる",
+    "meaning": "看",
+    "level": "N5",
+    "part_of_speech": "二类动词（一段）",
+    "examples": [
+      {
+        "jp": "テレビを見ます。",
+        "cn": "看电视。"
+      },
+      {
+        "jp": "あの映画を見ましたか。",
+        "cn": "看了那部电影吗？"
+      }
+    ],
+    "memory_tip": "見=目＋儿，用眼睛看",
+    "collocations": [
+      "映画を見る",
+      "窓から外を見る"
+    ]
+  },
+  {
+    "word": "聞く",
+    "kana": "きく",
+    "meaning": "听、问",
+    "level": "N5",
+    "part_of_speech": "一类动词（五段）",
+    "examples": [
+      {
+        "jp": "音楽を聞きます。",
+        "cn": "听音乐。"
+      },
+      {
+        "jp": "先生に質問を聞きました。",
+        "cn": "向老师问了问题。"
+      }
+    ],
+    "memory_tip": "用耳朵「聞く」倾听",
+    "collocations": [
+      "音楽を聞く",
+      "話を聞く"
+    ]
+  },
+  {
+    "word": "話す",
+    "kana": "はなす",
+    "meaning": "说、谈",
+    "level": "N5",
+    "part_of_speech": "一类动词（五段）",
+    "examples": [
+      {
+        "jp": "日本語で話してください。",
+        "cn": "请用日语说。"
+      },
+      {
+        "jp": "友達と電話で話しました。",
+        "cn": "和朋友在电话里聊了。"
+      }
+    ],
+    "memory_tip": "和「話(はなし)」同根",
+    "collocations": [
+      "日本語を話す",
+      "電話で話す"
+    ]
+  },
+  {
+    "word": "読む",
+    "kana": "よむ",
+    "meaning": "读",
+    "level": "N5",
+    "part_of_speech": "一类动词（五段）",
+    "examples": [
+      {
+        "jp": "本を読むのが好きです。",
+        "cn": "喜欢读书。"
+      },
+      {
+        "jp": "新聞を読みましたか。",
+        "cn": "读报纸了吗？"
+      }
+    ],
+    "collocations": [
+      "本を読む",
+      "新聞を読む"
+    ]
+  },
+  {
+    "word": "書く",
+    "kana": "かく",
+    "meaning": "写",
+    "level": "N5",
+    "part_of_speech": "一类动词（五段）",
+    "examples": [
+      {
+        "jp": "名前を書いてください。",
+        "cn": "请写下名字。"
+      },
+      {
+        "jp": "日記を毎日書いています。",
+        "cn": "每天在写日记。"
+      }
+    ],
+    "collocations": [
+      "字を書く",
+      "手紙を書く"
+    ]
+  },
+  {
+    "word": "買う",
+    "kana": "かう",
+    "meaning": "买",
+    "level": "N5",
+    "part_of_speech": "一类动词（五段）",
+    "examples": [
+      {
+        "jp": "スーパーで野菜を買いました。",
+        "cn": "在超市买了蔬菜。"
+      },
+      {
+        "jp": "新しい服を買いたいです。",
+        "cn": "想买新衣服。"
+      }
+    ],
+    "collocations": [
+      "買い物をする",
+      "切符を買う"
+    ]
+  },
+  {
+    "word": "会う",
+    "kana": "あう",
+    "meaning": "见面、遇见",
+    "level": "N5",
+    "part_of_speech": "一类动词（五段）",
+    "examples": [
+      {
+        "jp": "駅で友達に会いました。",
+        "cn": "在车站遇见了朋友。"
+      },
+      {
+        "jp": "明日、先生に会います。",
+        "cn": "明天见老师。"
+      }
+    ],
+    "memory_tip": "に会う——注意助词用に",
+    "collocations": [
+      "友達に会う",
+      "初めて会う"
+    ]
+  },
+  {
+    "word": "ある",
+    "kana": "ある",
+    "meaning": "有、在（无生命）",
+    "level": "N5",
+    "part_of_speech": "一类动词（五段）",
+    "examples": [
+      {
+        "jp": "机の上に本があります。",
+        "cn": "桌子上有书。"
+      },
+      {
+        "jp": "学校は駅の近くにあります。",
+        "cn": "学校在车站附近。"
+      }
+    ],
+    "memory_tip": "无生命物体的存在",
+    "collocations": [
+      "〜がある",
+      "〜にある"
+    ]
+  },
+  {
+    "word": "いる",
+    "kana": "いる",
+    "meaning": "有、在（有生命）",
+    "level": "N5",
+    "part_of_speech": "二类动词（一段）",
+    "examples": [
+      {
+        "jp": "教室に学生がいます。",
+        "cn": "教室里有学生。"
+      },
+      {
+        "jp": "猫は庭にいます。",
+        "cn": "猫在院子里。"
+      }
+    ],
+    "memory_tip": "有生命的人或动物用いる",
+    "collocations": [
+      "〜がいる",
+      "〜にいる"
+    ]
+  },
+  {
+    "word": "大きい",
+    "kana": "おおきい",
+    "meaning": "大的",
+    "level": "N5",
+    "part_of_speech": "一类形容词（い形容词）",
+    "examples": [
+      {
+        "jp": "この犬はとても大きいです。",
+        "cn": "这只狗非常大。"
+      },
+      {
+        "jp": "もっと大きい声で話してください。",
+        "cn": "请用更大的声音说。"
+      }
+    ],
+    "collocations": [
+      "大きい声",
+      "大きい家"
+    ]
+  },
+  {
+    "word": "小さい",
+    "kana": "ちいさい",
+    "meaning": "小的",
+    "level": "N5",
+    "part_of_speech": "一类形容词（い形容词）",
+    "examples": [
+      {
+        "jp": "この部屋は小さいです。",
+        "cn": "这个房间很小。"
+      },
+      {
+        "jp": "小さい子供が公園で遊んでいます。",
+        "cn": "小孩子在公园里玩。"
+      }
+    ],
+    "collocations": [
+      "小さい声",
+      "小さい町"
+    ]
+  },
+  {
+    "word": "新しい",
+    "kana": "あたらしい",
+    "meaning": "新的",
+    "level": "N5",
+    "part_of_speech": "一类形容词（い形容词）",
+    "examples": [
+      {
+        "jp": "新しい車を買いました。",
+        "cn": "买了新车。"
+      },
+      {
+        "jp": "新学期が始まります。",
+        "cn": "新学期开始了。"
+      }
+    ],
+    "collocations": [
+      "新しい服",
+      "新しい生活"
+    ]
+  },
+  {
+    "word": "古い",
+    "kana": "ふるい",
+    "meaning": "旧的",
+    "level": "N5",
+    "part_of_speech": "一类形容词（い形容词）",
+    "examples": [
+      {
+        "jp": "この机は古いです。",
+        "cn": "这张桌子很旧。"
+      },
+      {
+        "jp": "古い写真を見つけました。",
+        "cn": "找到了旧照片。"
+      }
+    ],
+    "collocations": [
+      "古い家",
+      "古い友達"
+    ]
+  },
+  {
+    "word": "美味しい",
+    "kana": "おいしい",
+    "meaning": "好吃的",
+    "level": "N5",
+    "part_of_speech": "一类形容词（い形容词）",
+    "examples": [
+      {
+        "jp": "このラーメンはとても美味しいです。",
+        "cn": "这碗拉面非常好吃。"
+      },
+      {
+        "jp": "母の料理が一番美味しいです。",
+        "cn": "妈妈做的菜最好吃。"
+      }
+    ],
+    "collocations": [
+      "美味しい料理",
+      "美味しい店"
+    ]
+  },
+  {
+    "word": "いい",
+    "kana": "いい",
+    "meaning": "好的",
+    "level": "N5",
+    "part_of_speech": "一类形容词（い形容词）",
+    "examples": [
+      {
+        "jp": "今日は天気がいいです。",
+        "cn": "今天天气好。"
+      },
+      {
+        "jp": "それはいい考えですね。",
+        "cn": "那是个好主意呢。"
+      }
+    ],
+    "memory_tip": "变形不规则：いい→よくない→よかった",
+    "collocations": [
+      "天気がいい",
+      "気持ちがいい"
+    ]
+  },
+  {
+    "word": "悪い",
+    "kana": "わるい",
+    "meaning": "坏的",
+    "level": "N5",
+    "part_of_speech": "一类形容词（い形容词）",
+    "examples": [
+      {
+        "jp": "今日は気分が悪いです。",
+        "cn": "今天身体不舒服。"
+      },
+      {
+        "jp": "テストの点数が悪かったです。",
+        "cn": "考试分数不好。"
+      }
+    ],
+    "collocations": [
+      "天気が悪い",
+      "都合が悪い"
+    ]
+  },
+  {
+    "word": "学校",
+    "kana": "がっこう",
+    "meaning": "学校",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "学校は家から近いです。",
+        "cn": "学校离家近。"
+      },
+      {
+        "jp": "毎日学校へ行きます。",
+        "cn": "每天去学校。"
+      }
+    ],
+    "collocations": [
+      "学校へ行く",
+      "学校生活"
+    ]
+  },
+  {
+    "word": "先生",
+    "kana": "せんせい",
+    "meaning": "老师",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "日本語の先生は優しいです。",
+        "cn": "日语老师很温柔。"
+      },
+      {
+        "jp": "先生、質問があります。",
+        "cn": "老师，我有问题。"
+      }
+    ],
+    "collocations": [
+      "先生になる",
+      "先生に聞く"
+    ]
+  },
+  {
+    "word": "学生",
+    "kana": "がくせい",
+    "meaning": "学生",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "私は日本語学校の学生です。",
+        "cn": "我是日语学校的学生。"
+      },
+      {
+        "jp": "学生たちは教室で勉強しています。",
+        "cn": "学生们在教室里学习。"
+      }
+    ],
+    "collocations": [
+      "学生生活",
+      "大学生"
+    ]
+  },
+  {
+    "word": "本",
+    "kana": "ほん",
+    "meaning": "书",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "この本はとても面白いです。",
+        "cn": "这本书很有趣。"
+      },
+      {
+        "jp": "図書館で本を借りました。",
+        "cn": "在图书馆借了书。"
+      }
+    ],
+    "collocations": [
+      "本を読む",
+      "教科書"
+    ]
+  },
+  {
+    "word": "水",
+    "kana": "みず",
+    "meaning": "水",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "冷たい水をください。",
+        "cn": "请给我冷水。"
+      },
+      {
+        "jp": "毎日たくさん水を飲みます。",
+        "cn": "每天喝很多水。"
+      }
+    ],
+    "collocations": [
+      "水を飲む",
+      "お水"
+    ]
+  },
+  {
+    "word": "日本語",
+    "kana": "にほんご",
+    "meaning": "日语",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "日本語を勉強しています。",
+        "cn": "正在学习日语。"
+      },
+      {
+        "jp": "日本語で話してください。",
+        "cn": "请用日语说。"
+      }
+    ],
+    "collocations": [
+      "日本語を話す",
+      "日本語の先生"
+    ]
+  },
+  {
+    "word": "人",
+    "kana": "ひと",
+    "meaning": "人",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "あの人は誰ですか。",
+        "cn": "那个人是谁？"
+      },
+      {
+        "jp": "多くの人が公園にいます。",
+        "cn": "很多人在公园里。"
+      }
+    ],
+    "collocations": [
+      "日本人",
+      "あの人"
+    ]
+  },
+  {
+    "word": "友達",
+    "kana": "ともだち",
+    "meaning": "朋友",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "彼は私の一番の友達です。",
+        "cn": "他是我最好的朋友。"
+      },
+      {
+        "jp": "新しい友達ができました。",
+        "cn": "交到了新朋友。"
+      }
+    ],
+    "collocations": [
+      "友達になる",
+      "友達と遊ぶ"
+    ]
+  },
+  {
+    "word": "今日",
+    "kana": "きょう",
+    "meaning": "今天",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "今日は金曜日です。",
+        "cn": "今天是星期五。"
+      },
+      {
+        "jp": "今日は何をしますか。",
+        "cn": "今天做什么？"
+      }
+    ],
+    "collocations": [
+      "今日の天気",
+      "今日から"
+    ]
+  },
+  {
+    "word": "明日",
+    "kana": "あした",
+    "meaning": "明天",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "明日は休みです。",
+        "cn": "明天休息。"
+      },
+      {
+        "jp": "明日、テストがあります。",
+        "cn": "明天有考试。"
+      }
+    ],
+    "collocations": [
+      "明日の朝",
+      "また明日"
+    ]
+  },
+  {
+    "word": "昨日",
+    "kana": "きのう",
+    "meaning": "昨天",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "昨日はとても忙しかったです。",
+        "cn": "昨天非常忙。"
+      },
+      {
+        "jp": "昨日、何を食べましたか。",
+        "cn": "昨天吃了什么？"
+      }
+    ],
+    "collocations": [
+      "昨日の夜",
+      "一昨日(おととい)"
+    ]
+  },
+  {
+    "word": "毎日",
+    "kana": "まいにち",
+    "meaning": "每天",
+    "level": "N5",
+    "part_of_speech": "副词",
+    "examples": [
+      {
+        "jp": "毎日、日本語を勉強しています。",
+        "cn": "每天都在学日语。"
+      },
+      {
+        "jp": "彼は毎日ジョギングをします。",
+        "cn": "他每天慢跑。"
+      }
+    ],
+    "collocations": [
+      "毎日の生活",
+      "毎日新聞"
+    ]
+  },
+  {
+    "word": "今",
+    "kana": "いま",
+    "meaning": "现在",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "今、何時ですか。",
+        "cn": "现在几点？"
+      },
+      {
+        "jp": "今から出かけます。",
+        "cn": "现在要出门。"
+      }
+    ],
+    "collocations": [
+      "今週",
+      "今年",
+      "今から"
+    ]
+  },
+  {
+    "word": "時",
+    "kana": "とき",
+    "meaning": "时候",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "子供の時、よくここで遊びました。",
+        "cn": "小时候经常在这里玩。"
+      },
+      {
+        "jp": "暇な時、何をしますか。",
+        "cn": "有空的时候做什么？"
+      }
+    ],
+    "collocations": [
+      "〜の時",
+      "その時"
+    ]
+  },
+  {
+    "word": "時間",
+    "kana": "じかん",
+    "meaning": "时间",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "時間がありません。急ぎましょう。",
+        "cn": "没时间了，快走吧。"
+      },
+      {
+        "jp": "毎日一時間勉強します。",
+        "cn": "每天学习一小时。"
+      }
+    ],
+    "collocations": [
+      "時間がある",
+      "時間がない"
+    ]
+  },
+  {
+    "word": "父",
+    "kana": "ちち",
+    "meaning": "父亲（自谦）",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "父は会社員です。",
+        "cn": "我父亲是公司职员。"
+      },
+      {
+        "jp": "父の誕生日は来月です。",
+        "cn": "父亲的生日是下个月。"
+      }
+    ],
+    "memory_tip": "称呼自己父亲用「ちち」，别人父亲用「お父さん」",
+    "collocations": [
+      "父の日(ちちのひ)"
+    ]
+  },
+  {
+    "word": "母",
+    "kana": "はは",
+    "meaning": "母亲（自谦）",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "母は料理が上手です。",
+        "cn": "我母亲擅长做菜。"
+      },
+      {
+        "jp": "母と買い物に行きました。",
+        "cn": "和母亲去购物了。"
+      }
+    ],
+    "memory_tip": "称呼自己母亲用「はは」，别人母亲用「お母さん」",
+    "collocations": [
+      "母の日(ははのひ)"
+    ]
+  },
+  {
+    "word": "兄",
+    "kana": "あに",
+    "meaning": "哥哥（自谦）",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "兄は大学生です。",
+        "cn": "我哥哥是大学生。"
+      },
+      {
+        "jp": "兄と一緒にゲームをしました。",
+        "cn": "和哥哥一起玩游戏了。"
+      }
+    ],
+    "collocations": [
+      "兄と弟"
+    ]
+  },
+  {
+    "word": "姉",
+    "kana": "あね",
+    "meaning": "姐姐（自谦）",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "姉は看護師です。",
+        "cn": "我姐姐是护士。"
+      },
+      {
+        "jp": "姉から手紙が来ました。",
+        "cn": "姐姐来信了。"
+      }
+    ],
+    "collocations": [
+      "姉と妹"
+    ]
+  },
+  {
+    "word": "私",
+    "kana": "わたし",
+    "meaning": "我",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "私は学生です。",
+        "cn": "我是学生。"
+      },
+      {
+        "jp": "これは私の本です。",
+        "cn": "这是我的书。"
+      }
+    ],
+    "collocations": [
+      "私は〜",
+      "私の〜"
+    ]
+  },
+  {
+    "word": "あなた",
+    "kana": "あなた",
+    "meaning": "你",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "あなたの名前は何ですか。",
+        "cn": "你的名字是什么？"
+      },
+      {
+        "jp": "これはあなたの傘ですか。",
+        "cn": "这是你的伞吗？"
+      }
+    ],
+    "collocations": [
+      "あなたは〜",
+      "あなたの〜"
+    ]
+  },
+  {
+    "word": "駅",
+    "kana": "えき",
+    "meaning": "车站",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "駅はここから歩いて5分です。",
+        "cn": "车站从这里走路5分钟。"
+      },
+      {
+        "jp": "駅で友達を待っています。",
+        "cn": "在车站等朋友。"
+      }
+    ],
+    "collocations": [
+      "駅まで",
+      "駅前"
+    ]
+  },
+  {
+    "word": "店",
+    "kana": "みせ",
+    "meaning": "店",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "この店のケーキは美味しいです。",
+        "cn": "这家店的蛋糕很好吃。"
+      },
+      {
+        "jp": "新しい店ができました。",
+        "cn": "开了新店。"
+      }
+    ],
+    "collocations": [
+      "店の人",
+      "お店"
+    ]
+  },
+  {
+    "word": "病院",
+    "kana": "びょういん",
+    "meaning": "医院",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "病院へ行きます。",
+        "cn": "去医院。"
+      },
+      {
+        "jp": "この近くに病院がありますか。",
+        "cn": "这附近有医院吗？"
+      }
+    ],
+    "collocations": [
+      "病院に行く",
+      "入院する"
+    ]
+  },
+  {
+    "word": "天気",
+    "kana": "てんき",
+    "meaning": "天气",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "今日はいい天気ですね。",
+        "cn": "今天天气真好啊。"
+      },
+      {
+        "jp": "明日の天気はどうですか。",
+        "cn": "明天天气怎么样？"
+      }
+    ],
+    "collocations": [
+      "天気予報",
+      "いい天気"
+    ]
+  },
+  {
+    "word": "電話",
+    "kana": "でんわ",
+    "meaning": "电话",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "友達に電話をかけました。",
+        "cn": "给朋友打了电话。"
+      },
+      {
+        "jp": "電話番号を教えてください。",
+        "cn": "请告诉我电话号码。"
+      }
+    ],
+    "collocations": [
+      "電話する",
+      "電話番号"
+    ]
+  },
+  {
+    "word": "名前",
+    "kana": "なまえ",
+    "meaning": "名字",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "あなたの名前を教えてください。",
+        "cn": "请告诉我你的名字。"
+      },
+      {
+        "jp": "この花の名前を知っていますか。",
+        "cn": "知道这花的名字吗？"
+      }
+    ],
+    "collocations": [
+      "名前を書く",
+      "名前をつける"
+    ]
+  },
+  {
+    "word": "家",
+    "kana": "いえ",
+    "meaning": "家、房子",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "私の家は郊外にあります。",
+        "cn": "我家在郊外。"
+      },
+      {
+        "jp": "家に帰ります。",
+        "cn": "回家。"
+      }
+    ],
+    "collocations": [
+      "家に帰る",
+      "家を出る"
+    ]
+  },
+  {
+    "word": "部屋",
+    "kana": "へや",
+    "meaning": "房间",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "部屋を掃除しました。",
+        "cn": "打扫了房间。"
+      },
+      {
+        "jp": "私の部屋は狭いです。",
+        "cn": "我的房间很窄。"
+      }
+    ],
+    "collocations": [
+      "部屋に入る",
+      "自分の部屋"
+    ]
+  },
+  {
+    "word": "食べ物",
+    "kana": "たべもの",
+    "meaning": "食物",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "好きな食べ物は何ですか。",
+        "cn": "喜欢的食物是什么？"
+      },
+      {
+        "jp": "食べ物を買いに行きます。",
+        "cn": "去买食物。"
+      }
+    ],
+    "collocations": [
+      "美味しい食べ物",
+      "日本食"
+    ]
+  },
+  {
+    "word": "飲み物",
+    "kana": "のみもの",
+    "meaning": "饮料",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "冷たい飲み物がほしいです。",
+        "cn": "想要冷饮。"
+      },
+      {
+        "jp": "飲み物は何がいいですか。",
+        "cn": "饮料要什么好呢？"
+      }
+    ],
+    "collocations": [
+      "飲み物を頼む",
+      "お飲み物"
+    ]
+  },
+  {
+    "word": "車",
+    "kana": "くるま",
+    "meaning": "车",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "新しい車を買いました。",
+        "cn": "买了新车。"
+      },
+      {
+        "jp": "車で会社へ行きます。",
+        "cn": "开车去公司。"
+      }
+    ],
+    "collocations": [
+      "車に乗る",
+      "車を運転する"
+    ]
+  },
+  {
+    "word": "電車",
+    "kana": "でんしゃ",
+    "meaning": "电车、火车",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "電車で学校へ行きます。",
+        "cn": "坐电车去学校。"
+      },
+      {
+        "jp": "電車が遅れています。",
+        "cn": "电车晚点了。"
+      }
+    ],
+    "collocations": [
+      "電車に乗る",
+      "電車の駅"
+    ]
+  },
+  {
+    "word": "お金",
+    "kana": "おかね",
+    "meaning": "钱",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "お金が足りません。",
+        "cn": "钱不够。"
+      },
+      {
+        "jp": "お金を忘れました。",
+        "cn": "忘带钱了。"
+      }
+    ],
+    "collocations": [
+      "お金を払う",
+      "お金持ち"
+    ]
+  },
+  {
+    "word": "一つ",
+    "kana": "ひとつ",
+    "meaning": "一个",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "りんごを一つください。",
+        "cn": "请给我一个苹果。"
+      },
+      {
+        "jp": "もう一つ質問があります。",
+        "cn": "还有一个问题。"
+      }
+    ],
+    "collocations": [
+      "一つずつ",
+      "あと一つ"
+    ]
+  },
+  {
+    "word": "二つ",
+    "kana": "ふたつ",
+    "meaning": "两个",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "ケーキを二つ買いました。",
+        "cn": "买了两个蛋糕。"
+      },
+      {
+        "jp": "子供が二ついます。",
+        "cn": "有两个孩子。"
+      }
+    ]
+  },
+  {
+    "word": "三つ",
+    "kana": "みっつ",
+    "meaning": "三个",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "みかんを三つ食べました。",
+        "cn": "吃了三个橘子。"
+      }
+    ]
+  },
+  {
+    "word": "月曜日",
+    "kana": "げつようび",
+    "meaning": "星期一",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "月曜日にテストがあります。",
+        "cn": "星期一有考试。"
+      }
+    ],
+    "collocations": [
+      "月曜日の朝"
+    ]
+  },
+  {
+    "word": "火曜日",
+    "kana": "かようび",
+    "meaning": "星期二",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "火曜日は日本語の授業があります。",
+        "cn": "星期二有日语课。"
+      }
+    ]
+  },
+  {
+    "word": "水曜日",
+    "kana": "すいようび",
+    "meaning": "星期三",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "水曜日に会いましょう。",
+        "cn": "星期三见吧。"
+      }
+    ]
+  },
+  {
+    "word": "木曜日",
+    "kana": "もくようび",
+    "meaning": "星期四",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "木曜日までに宿題を出してください。",
+        "cn": "请在星期四之前交作业。"
+      }
+    ]
+  },
+  {
+    "word": "金曜日",
+    "kana": "きんようび",
+    "meaning": "星期五",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "金曜日の夜はいつも遅くまで起きています。",
+        "cn": "星期五晚上总是熬夜。"
+      }
+    ]
+  },
+  {
+    "word": "土曜日",
+    "kana": "どようび",
+    "meaning": "星期六",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "土曜日に友達と映画を見ます。",
+        "cn": "星期六和朋友看电影。"
+      }
+    ]
+  },
+  {
+    "word": "日曜日",
+    "kana": "にちようび",
+    "meaning": "星期日",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "日曜日はいつも家で休みます。",
+        "cn": "星期日总是在家休息。"
+      }
+    ]
+  },
+  {
+    "word": "赤",
+    "kana": "あか",
+    "meaning": "红色",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "赤い花が好きです。",
+        "cn": "喜欢红色的花。"
+      },
+      {
+        "jp": "信号が赤になりました。",
+        "cn": "信号灯变红了。"
+      }
+    ],
+    "collocations": [
+      "赤色",
+      "赤ちゃん"
+    ]
+  },
+  {
+    "word": "青",
+    "kana": "あお",
+    "meaning": "蓝色",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "今日の空はとても青いです。",
+        "cn": "今天的天空很蓝。"
+      },
+      {
+        "jp": "青い海を見に行きたいです。",
+        "cn": "想去看蓝色的大海。"
+      }
+    ],
+    "collocations": [
+      "青空",
+      "青色"
+    ]
+  },
+  {
+    "word": "白",
+    "kana": "しろ",
+    "meaning": "白色",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "白い服を着ています。",
+        "cn": "穿着白色的衣服。"
+      },
+      {
+        "jp": "雪が降って、外が白くなりました。",
+        "cn": "下雪了，外面变白了。"
+      }
+    ],
+    "collocations": [
+      "白い雲",
+      "白黒"
+    ]
+  },
+  {
+    "word": "黒",
+    "kana": "くろ",
+    "meaning": "黑色",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "黒い猫がいます。",
+        "cn": "有只黑猫。"
+      },
+      {
+        "jp": "黒いペンで書いてください。",
+        "cn": "请用黑笔写。"
+      }
+    ],
+    "collocations": [
+      "黒板",
+      "黒色"
+    ]
+  },
+  {
+    "word": "右",
+    "kana": "みぎ",
+    "meaning": "右",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "次の交差点を右に曲がってください。",
+        "cn": "请在下个路口右转。"
+      },
+      {
+        "jp": "右側に銀行があります。",
+        "cn": "右边有银行。"
+      }
+    ],
+    "collocations": [
+      "右手",
+      "右折"
+    ]
+  },
+  {
+    "word": "左",
+    "kana": "ひだり",
+    "meaning": "左",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "左にコンビニがあります。",
+        "cn": "左边有便利店。"
+      },
+      {
+        "jp": "左手で字を書きます。",
+        "cn": "用左手写字。"
+      }
+    ],
+    "collocations": [
+      "左手",
+      "左側"
+    ]
+  },
+  {
+    "word": "上",
+    "kana": "うえ",
+    "meaning": "上",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "机の上に本があります。",
+        "cn": "桌子上有书。"
+      },
+      {
+        "jp": "猫が木の上にいます。",
+        "cn": "猫在树上。"
+      }
+    ],
+    "collocations": [
+      "〜の上",
+      "その上"
+    ]
+  },
+  {
+    "word": "下",
+    "kana": "した",
+    "meaning": "下",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "机の下に猫がいます。",
+        "cn": "桌子下面有猫。"
+      },
+      {
+        "jp": "ベッドの下を見てください。",
+        "cn": "请看床底下。"
+      }
+    ],
+    "collocations": [
+      "〜の下",
+      "靴下"
+    ]
+  },
+  {
+    "word": "中",
+    "kana": "なか",
+    "meaning": "里",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "かばんの中に財布があります。",
+        "cn": "包里有钱包。"
+      },
+      {
+        "jp": "部屋の中は暖かいです。",
+        "cn": "房间里很暖和。"
+      }
+    ],
+    "collocations": [
+      "〜の中",
+      "一日中"
+    ]
+  },
+  {
+    "word": "外",
+    "kana": "そと",
+    "meaning": "外",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "外で遊びましょう。",
+        "cn": "在外面玩吧。"
+      },
+      {
+        "jp": "外は寒いですから、コートを着てください。",
+        "cn": "外面冷，请穿外套。"
+      }
+    ],
+    "collocations": [
+      "外に出る",
+      "外国"
+    ]
+  },
+  {
+    "word": "前",
+    "kana": "まえ",
+    "meaning": "前",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "駅の前で待っています。",
+        "cn": "在车站前等。"
+      },
+      {
+        "jp": "ご飯を食べる前に手を洗います。",
+        "cn": "吃饭前洗手。"
+      }
+    ],
+    "collocations": [
+      "〜の前",
+      "名前"
+    ]
+  },
+  {
+    "word": "後ろ",
+    "kana": "うしろ",
+    "meaning": "后",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "後ろを見てください。",
+        "cn": "请看后面。"
+      },
+      {
+        "jp": "学校の後ろに公園があります。",
+        "cn": "学校后面有公园。"
+      }
+    ],
+    "collocations": [
+      "後ろの人",
+      "後ろ向き"
+    ]
+  },
+  {
+    "word": "春",
+    "kana": "はる",
+    "meaning": "春天",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "春になると桜が咲きます。",
+        "cn": "一到春天樱花就开。"
+      },
+      {
+        "jp": "私は春が一番好きです。",
+        "cn": "我最喜欢春天。"
+      }
+    ],
+    "collocations": [
+      "春休み",
+      "新学期"
+    ]
+  },
+  {
+    "word": "夏",
+    "kana": "なつ",
+    "meaning": "夏天",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "日本の夏は蒸し暑いです。",
+        "cn": "日本的夏天闷热。"
+      },
+      {
+        "jp": "夏休みに海へ行きます。",
+        "cn": "暑假去海边。"
+      }
+    ],
+    "collocations": [
+      "夏休み",
+      "真夏"
+    ]
+  },
+  {
+    "word": "秋",
+    "kana": "あき",
+    "meaning": "秋天",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "秋は涼しくて過ごしやすいです。",
+        "cn": "秋天凉快舒适。"
+      },
+      {
+        "jp": "秋になると紅葉がきれいです。",
+        "cn": "一到秋天红叶很美。"
+      }
+    ],
+    "collocations": [
+      "秋風",
+      "秋の味覚"
+    ]
+  },
+  {
+    "word": "冬",
+    "kana": "ふゆ",
+    "meaning": "冬天",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "冬には雪が降ります。",
+        "cn": "冬天下雪。"
+      },
+      {
+        "jp": "冬休みにスキーに行きます。",
+        "cn": "寒假去滑雪。"
+      }
+    ],
+    "collocations": [
+      "冬休み",
+      "真冬"
+    ]
+  },
+  {
+    "word": "朝",
+    "kana": "あさ",
+    "meaning": "早上",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "毎朝6時に起きます。",
+        "cn": "每天早上6点起床。"
+      },
+      {
+        "jp": "朝ごはんを食べましたか。",
+        "cn": "吃早饭了吗？"
+      }
+    ],
+    "collocations": [
+      "朝ご飯",
+      "今朝"
+    ]
+  },
+  {
+    "word": "昼",
+    "kana": "ひる",
+    "meaning": "白天、中午",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "昼ごはんは何を食べますか。",
+        "cn": "午饭吃什么？"
+      },
+      {
+        "jp": "昼休みに散歩します。",
+        "cn": "午休时散步。"
+      }
+    ],
+    "collocations": [
+      "昼ご飯",
+      "昼休み"
+    ]
+  },
+  {
+    "word": "夜",
+    "kana": "よる",
+    "meaning": "晚上",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "夜は早く寝ます。",
+        "cn": "晚上早点睡。"
+      },
+      {
+        "jp": "昨日の夜、何をしましたか。",
+        "cn": "昨晚做了什么？"
+      }
+    ],
+    "collocations": [
+      "夜ご飯",
+      "今夜"
+    ]
+  },
+  {
+    "word": "一",
+    "kana": "いち",
+    "meaning": "一",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "りんごを一つください。",
+        "cn": "请给我一个苹果。"
+      }
+    ]
+  },
+  {
+    "word": "二",
+    "kana": "に",
+    "meaning": "二",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "二階の部屋です。",
+        "cn": "是二楼的房间。"
+      }
+    ]
+  },
+  {
+    "word": "三",
+    "kana": "さん",
+    "meaning": "三",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "三人で出かけました。",
+        "cn": "三个人一起出门了。"
+      }
+    ]
+  },
+  {
+    "word": "四",
+    "kana": "し/よん",
+    "meaning": "四",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "四月は新学期です。",
+        "cn": "四月是新学期。"
+      }
+    ]
+  },
+  {
+    "word": "五",
+    "kana": "ご",
+    "meaning": "五",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "五分待ってください。",
+        "cn": "请等五分钟。"
+      }
+    ]
+  },
+  {
+    "word": "六",
+    "kana": "ろく",
+    "meaning": "六",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "六時に起きます。",
+        "cn": "六点起床。"
+      }
+    ]
+  },
+  {
+    "word": "七",
+    "kana": "しち/なな",
+    "meaning": "七",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "七月は暑いです。",
+        "cn": "七月很热。"
+      }
+    ]
+  },
+  {
+    "word": "八",
+    "kana": "はち",
+    "meaning": "八",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "八時から授業が始まります。",
+        "cn": "8点开始上课。"
+      }
+    ]
+  },
+  {
+    "word": "九",
+    "kana": "きゅう/く",
+    "meaning": "九",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "九時までに来てください。",
+        "cn": "请在9点之前来。"
+      }
+    ]
+  },
+  {
+    "word": "十",
+    "kana": "じゅう",
+    "meaning": "十",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "十分かかります。",
+        "cn": "需要十分钟。"
+      }
+    ]
+  },
+  {
+    "word": "百",
+    "kana": "ひゃく",
+    "meaning": "一百",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "この本は百円です。",
+        "cn": "这本书100日元。"
+      }
+    ]
+  },
+  {
+    "word": "千",
+    "kana": "せん",
+    "meaning": "一千",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "この町には千人の人が住んでいます。",
+        "cn": "这个镇上住着1000人。"
+      }
+    ]
+  },
+  {
+    "word": "万",
+    "kana": "まん",
+    "meaning": "一万",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "この車は百万円です。",
+        "cn": "这辆车100万日元。"
+      }
+    ]
+  },
+  {
+    "word": "お父さん",
+    "kana": "おとうさん",
+    "meaning": "父亲（尊称）",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "お父さんはお元気ですか。",
+        "cn": "您父亲身体好吗？"
+      }
+    ]
+  },
+  {
+    "word": "お母さん",
+    "kana": "おかあさん",
+    "meaning": "母亲（尊称）",
+    "level": "N5",
+    "part_of_speech": "名词",
+    "examples": [
+      {
+        "jp": "お母さんによろしく。",
+        "cn": "向您母亲问好。"
+      }
+    ]
+  },
+  {
+    "word": "朝ご飯",
+    "kana": "あさごはん",
+    "meaning": "早饭",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③"
+  },
+  {
+    "word": "足",
+    "kana": "あし",
+    "meaning": "脚，腿",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "足が長なが］い",
+        "cn": "腿长"
+      },
+      {
+        "jp": "足跡あしあと］",
+        "cn": "足迹，脚印"
+      },
+      {
+        "jp": "足を洗あら］う",
+        "cn": "洗手不干，改邪归正"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "頭",
+    "kana": "あたま",
+    "meaning": "头，脑袋",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "頭がいい",
+        "cn": "聪明，头脑好）、頭が下［さ］がる（佩服"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②③"
+  },
+  {
+    "word": "後",
+    "kana": "あと",
+    "meaning": "后面，后方；以后",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "食事しょくじ］の後お茶ちゃ］を飲の］む",
+        "cn": "饭后喝茶）、また後で\t（回头见"
+      },
+      {
+        "jp": "後の祭まつ］り",
+        "cn": "马后炮"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "雨",
+    "kana": "あめ",
+    "meaning": "雨",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "飴",
+    "kana": "あめ",
+    "meaning": "糖，饴糖",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "池",
+    "kana": "いけ",
+    "meaning": "池塘",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "医者",
+    "kana": "いしゃ",
+    "meaning": "医生",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "医者にかかる",
+        "cn": "看医生）、医者に診［み］てもらう（请医生看病"
+      },
+      {
+        "jp": "歯医者はいしゃ］",
+        "cn": "牙医"
+      },
+      {
+        "jp": "医師いし］",
+        "cn": "医生"
+      },
+      {
+        "jp": "いすに座すわ］る",
+        "cn": "坐在椅子上"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "一日",
+    "kana": "いちにち",
+    "meaning": "一天",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "④"
+  },
+  {
+    "word": "五日",
+    "kana": "いつか",
+    "meaning": "五天；五日，五号",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③⓪"
+  },
+  {
+    "word": "五つ",
+    "kana": "いつつ",
+    "meaning": "五个；五岁",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "犬",
+    "kana": "いぬ",
+    "meaning": "狗",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "意味",
+    "kana": "いみ",
+    "meaning": "意思",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "単語たんご］の意味を調しら］べる",
+        "cn": "查单词的意思"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "妹",
+    "kana": "いもうと",
+    "meaning": "妹妹",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "④"
+  },
+  {
+    "word": "入り口",
+    "kana": "いりぐち",
+    "meaning": "入口",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "出口でぐち］",
+        "cn": "出口"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "色",
+    "kana": "いろ",
+    "meaning": "颜色",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "赤あか］い色",
+        "cn": "红色"
+      },
+      {
+        "jp": "顔色かおいろ］",
+        "cn": "脸色，气色"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "歌",
+    "kana": "うた",
+    "meaning": "歌，歌曲",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "内側うちがわ］",
+        "cn": "内侧，里面"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "海",
+    "kana": "うみ",
+    "meaning": "海",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "裏",
+    "kana": "うら",
+    "meaning": "背面；后边；里子",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "裏の出口でぐち］",
+        "cn": "后面的出口"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "上着",
+    "kana": "うわぎ",
+    "meaning": "上衣",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "絵",
+    "kana": "え",
+    "meaning": "画",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "絵をかく",
+        "cn": "画画"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "映画",
+    "kana": "えいが",
+    "meaning": "电影",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "映画をとる",
+        "cn": "拍摄电影）、映画を見［み］に行［い］く（去看电影"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①⓪"
+  },
+  {
+    "word": "映画館",
+    "kana": "えいがかん",
+    "meaning": "电影院",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③"
+  },
+  {
+    "word": "英語",
+    "kana": "えいご",
+    "meaning": "英语",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "駅前",
+    "kana": "えきまえ",
+    "meaning": "站前，车站附近",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③⓪"
+  },
+  {
+    "word": "円",
+    "kana": "えん",
+    "meaning": "圆形；日元",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "鉛筆",
+    "kana": "えんぴつ",
+    "meaning": "铅笔",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "お菓子",
+    "kana": "おかし",
+    "meaning": "（日式）点心",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "奥さん",
+    "kana": "おくさん",
+    "meaning": "（对别人妻子的敬称）夫人，太太",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "お酒",
+    "kana": "おさけ",
+    "meaning": "酒",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "お皿",
+    "kana": "おさら",
+    "meaning": "盘子",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "お茶",
+    "kana": "おちゃ",
+    "meaning": "茶",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "お茶を入い］れる",
+        "cn": "泡茶，沏茶"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "夫",
+    "kana": "おっと",
+    "meaning": "丈夫",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "お手洗い",
+    "kana": "おてあらい",
+    "meaning": "厕所，洗手间",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③"
+  },
+  {
+    "word": "弟",
+    "kana": "おとうと",
+    "meaning": "弟弟",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "④"
+  },
+  {
+    "word": "男",
+    "kana": "おとこ",
+    "meaning": "男人，男性",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③"
+  },
+  {
+    "word": "男の子",
+    "kana": "おとこのこ",
+    "meaning": "男孩",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③"
+  },
+  {
+    "word": "一昨日",
+    "kana": "おととい",
+    "meaning": "前天",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "一昨年",
+    "kana": "おととし",
+    "meaning": "前年",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "大人",
+    "kana": "おとな",
+    "meaning": "大人，成年人",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "成人せいじん］",
+        "cn": "成年人"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "お腹",
+    "kana": "おなか",
+    "meaning": "肚子",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "おなかが痛いた］い",
+        "cn": "肚子疼）、おなかがすいた（肚子饿了"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "お兄さん",
+    "kana": "おにいさん",
+    "meaning": "哥哥",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "お風呂",
+    "kana": "おふろ",
+    "meaning": "洗澡水；浴缸",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "お弁当",
+    "kana": "おべんとう",
+    "meaning": "盒饭，便当",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "音楽",
+    "kana": "おんがく",
+    "meaning": "音乐",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "温泉",
+    "kana": "おんせん",
+    "meaning": "温泉",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "女",
+    "kana": "おんな",
+    "meaning": "女人，女性",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③"
+  },
+  {
+    "word": "女の子",
+    "kana": "おんなのこ",
+    "meaning": "女孩",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③"
+  },
+  {
+    "word": "会議",
+    "kana": "かいぎ",
+    "meaning": "会议",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "会議を開ひら］く",
+        "cn": "举行会议）、会議に出席［しゅっせき］する（出席\t会议"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "外国",
+    "kana": "がいこく",
+    "meaning": "外国",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "会社",
+    "kana": "かいしゃ",
+    "meaning": "公司",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "貿易会社ぼうえきがいしゃ］",
+        "cn": "贸易公司"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "階段",
+    "kana": "かいだん",
+    "meaning": "台阶，楼梯；阶段",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "階段を上あ］がる",
+        "cn": "上楼梯"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "買い物",
+    "kana": "かいもの",
+    "meaning": "购物，买东西",
+    "level": "N5",
+    "part_of_speech": "名·自サ",
+    "examples": [
+      {
+        "jp": "買い物をする",
+        "cn": "购物）、買い物に行［い］く（去购物"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "顔",
+    "kana": "かお",
+    "meaning": "脸",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "きれいな顔",
+        "cn": "漂亮的面孔）、顔を洗［あら］う（洗脸"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "鍵",
+    "kana": "かぎ",
+    "meaning": "钥匙；关键",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "傘",
+    "kana": "かさ",
+    "meaning": "伞",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "傘をさす",
+        "cn": "撑伞，打伞"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "風",
+    "kana": "かぜ",
+    "meaning": "风",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "風が吹ふ］く",
+        "cn": "刮风"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "風邪",
+    "kana": "かぜ",
+    "meaning": "感冒",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "風邪を引ひ］く",
+        "cn": "感冒"
+      },
+      {
+        "jp": "風邪薬かぜぐすり］",
+        "cn": "感冒药"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "家族",
+    "kana": "かぞく",
+    "meaning": "家族",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "方",
+    "kana": "かた",
+    "meaning": "（对人的尊称）位",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "この方",
+        "cn": "这一位）、横井［よこい］さんという方（姓横井的人"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "片仮名",
+    "kana": "かたかな",
+    "meaning": "片假名",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③"
+  },
+  {
+    "word": "形",
+    "kana": "かたち",
+    "meaning": "形状；形态，形式",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "角",
+    "kana": "かど",
+    "meaning": "角；拐角；棱角",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "家内",
+    "kana": "かない",
+    "meaning": "家中；内人",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "花瓶",
+    "kana": "かびん",
+    "meaning": "花瓶",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "紙",
+    "kana": "かみ",
+    "meaning": "纸",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "体",
+    "kana": "からだ",
+    "meaning": "身体",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "川",
+    "kana": "かわ",
+    "meaning": "河",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "漢字",
+    "kana": "かんじ",
+    "meaning": "汉字",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "木",
+    "kana": "き",
+    "meaning": "树，树木",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "木き］に登のぼ］る",
+        "cn": "爬树）、木を植［う］える（植树"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "黄色",
+    "kana": "きいろ",
+    "meaning": "黄色",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "北",
+    "kana": "きた",
+    "meaning": "北，北方",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪②"
+  },
+  {
+    "word": "喫茶店",
+    "kana": "きっさてん",
+    "meaning": "咖啡馆",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③⓪"
+  },
+  {
+    "word": "切手",
+    "kana": "きって",
+    "meaning": "邮票",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "切符",
+    "kana": "きっぷ",
+    "meaning": "票，券",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "客",
+    "kana": "きゃく",
+    "meaning": "客人",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "九",
+    "kana": "きゅう",
+    "meaning": "九",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "牛肉",
+    "kana": "ぎゅうにく",
+    "meaning": "牛肉",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "牛乳",
+    "kana": "ぎゅうにゅう",
+    "meaning": "牛奶",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "ミルク ",
+        "cn": "牛奶"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "教室",
+    "kana": "きょうしつ",
+    "meaning": "教室",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "兄弟",
+    "kana": "きょうだい",
+    "meaning": "兄弟姐妹",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "去年",
+    "kana": "きょねん",
+    "meaning": "去年",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "銀行",
+    "kana": "ぎんこう",
+    "meaning": "银行",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "九",
+    "kana": "く",
+    "meaning": "九",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "空港",
+    "kana": "くうこう",
+    "meaning": "机场",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "薬",
+    "kana": "くすり",
+    "meaning": "药",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "薬を飲の］む",
+        "cn": "吃药"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "果物",
+    "kana": "くだもの",
+    "meaning": "水果",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "口",
+    "kana": "くち",
+    "meaning": "嘴",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "靴",
+    "kana": "くつ",
+    "meaning": "鞋",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "靴をぬぐ",
+        "cn": "脱鞋）、靴をはく（穿鞋"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "靴下",
+    "kana": "くつした",
+    "meaning": "袜子",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "靴下をはく",
+        "cn": "穿袜子）、靴下を脱［ぬ］ぐ（脱袜子"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②④"
+  },
+  {
+    "word": "国",
+    "kana": "くに",
+    "meaning": "国家",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "曇り",
+    "kana": "くもり",
+    "meaning": "（天）阴",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③"
+  },
+  {
+    "word": "警官",
+    "kana": "けいかん",
+    "meaning": "警察",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "今朝",
+    "kana": "けさ",
+    "meaning": "今天早上",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "景色",
+    "kana": "けしき",
+    "meaning": "景色，风景",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "景色がいい",
+        "cn": "景色优美"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "結婚",
+    "kana": "けっこん",
+    "meaning": "结婚",
+    "level": "N5",
+    "part_of_speech": "名·自サ",
+    "examples": [
+      {
+        "jp": "結婚式けっこんしき］",
+        "cn": "婚礼"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "見学",
+    "kana": "けんがく",
+    "meaning": "参观学习",
+    "level": "N5",
+    "part_of_speech": "名·他サ",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "玄関",
+    "kana": "げんかん",
+    "meaning": "正门，大门，门口",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "元気",
+    "kana": "げんき",
+    "meaning": "精神，朝气",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "元気がない",
+        "cn": "无精打采"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "公園",
+    "kana": "こうえん",
+    "meaning": "公园",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "紅茶",
+    "kana": "こうちゃ",
+    "meaning": "红茶",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "交番",
+    "kana": "こうばん",
+    "meaning": "派出所",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "声",
+    "kana": "こえ",
+    "meaning": "声音",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "大おお］きな声",
+        "cn": "大声"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "午後",
+    "kana": "ごご",
+    "meaning": "下午",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "九日",
+    "kana": "ここのか",
+    "meaning": "九天；九日，九号",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "④"
+  },
+  {
+    "word": "九つ",
+    "kana": "ここのつ",
+    "meaning": "九，九个；九岁",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "午前",
+    "kana": "ごぜん",
+    "meaning": "上午",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "答え",
+    "kana": "こたえ",
+    "meaning": "回答，答复",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "今年",
+    "kana": "ことし",
+    "meaning": "今年",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "言葉",
+    "kana": "ことば",
+    "meaning": "语言",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "言葉遣いことばづかい］",
+        "cn": "说法，措辞"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③"
+  },
+  {
+    "word": "子ども",
+    "kana": "こども",
+    "meaning": "儿童；自己的儿女",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "この辺",
+    "kana": "このへん",
+    "meaning": "这里，附近",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "ご飯",
+    "kana": "ごはん",
+    "meaning": "饭",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "ご飯を食た］べる",
+        "cn": "吃饭"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "今月",
+    "kana": "こんげつ",
+    "meaning": "这个月",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "今週",
+    "kana": "こんしゅう",
+    "meaning": "本周",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "今度",
+    "kana": "こんど",
+    "meaning": "这次；下次",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "今晩",
+    "kana": "こんばん",
+    "meaning": "今晚",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "財布",
+    "kana": "さいふ",
+    "meaning": "钱包",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "魚",
+    "kana": "さかな",
+    "meaning": "鱼",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "魚を釣つ］る",
+        "cn": "钓鱼"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "先",
+    "kana": "さき",
+    "meaning": "前方；尖端；最初",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "どうぞお先に",
+        "cn": "请先走"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "作文",
+    "kana": "さくぶん",
+    "meaning": "作文",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "桜",
+    "kana": "さくら",
+    "meaning": "樱花",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "雑誌",
+    "kana": "ざっし",
+    "meaning": "杂志",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "砂糖",
+    "kana": "さとう",
+    "meaning": "糖，砂糖",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "再来年",
+    "kana": "さらいねん",
+    "meaning": "后年",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "散歩",
+    "kana": "さんぽ",
+    "meaning": "散步",
+    "level": "N5",
+    "part_of_speech": "名·自サ",
+    "examples": [
+      {
+        "jp": "公園こうえん］を散歩する",
+        "cn": "在公园散步"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "四",
+    "kana": "し",
+    "meaning": "四",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "字",
+    "kana": "じ",
+    "meaning": "字，文字",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "字を書か］く",
+        "cn": "写字"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "試合",
+    "kana": "しあい",
+    "meaning": "比赛",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "試合をする",
+        "cn": "进行比赛"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "塩",
+    "kana": "しお",
+    "meaning": "盐",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "試験",
+    "kana": "しけん",
+    "meaning": "考试",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "試験を受う］ける",
+        "cn": "参加考试）、試験に合格［ごうかく］する（考试及格；被录取"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①②"
+  },
+  {
+    "word": "仕事",
+    "kana": "しごと",
+    "meaning": "工作",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "仕事に出で］かける",
+        "cn": "去上班"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "辞書",
+    "kana": "じしょ",
+    "meaning": "辞典，词典，字典",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "辞書で調しら］べる",
+        "cn": "查词典"
+      },
+      {
+        "jp": "電子辞書でんしじしょ］",
+        "cn": "电子词典"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "七",
+    "kana": "しち",
+    "meaning": "七",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "質問",
+    "kana": "しつもん",
+    "meaning": "询问，提问",
+    "level": "N5",
+    "part_of_speech": "名·自他サ",
+    "examples": [
+      {
+        "jp": "質問に答こた］える",
+        "cn": "回答提问"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "自転車",
+    "kana": "じてんしゃ",
+    "meaning": "自行车",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "自転車に乗の］る",
+        "cn": "骑自行车"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②⓪"
+  },
+  {
+    "word": "字引",
+    "kana": "じびき",
+    "meaning": "字典，词典，辞典",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "字引を引ひ］く",
+        "cn": "查字典"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③"
+  },
+  {
+    "word": "事務室",
+    "kana": "じむしつ",
+    "meaning": "事务所，办公室",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "写真",
+    "kana": "しゃしん",
+    "meaning": "照片",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "写真をとる",
+        "cn": "照相，拍照"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "住所",
+    "kana": "じゅうしょ",
+    "meaning": "住址，地址，住所",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "住所を変更へんこう］する",
+        "cn": "改变住址"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "授業",
+    "kana": "じゅぎょう",
+    "meaning": "授课",
+    "level": "N5",
+    "part_of_speech": "名·自サ",
+    "examples": [
+      {
+        "jp": "授業をさぼる",
+        "cn": "旷课）、授業を受［う］ける（听课"
+      },
+      {
+        "jp": "授業料じゅぎょうりょう］",
+        "cn": "学费"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "宿題",
+    "kana": "しゅくだい",
+    "meaning": "作业",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "趣味",
+    "kana": "しゅみ",
+    "meaning": "兴趣，爱好",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "音楽おんがく］に趣味を持も］つ",
+        "cn": "爱好音乐"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "種類",
+    "kana": "しゅるい",
+    "meaning": "种类",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "種類が異こと］なる",
+        "cn": "种类不同"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "順番",
+    "kana": "じゅんばん",
+    "meaning": "顺序，次序；排号，轮流",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "食事",
+    "kana": "しょくじ",
+    "meaning": "吃饭，进餐，饮食",
+    "level": "N5",
+    "part_of_speech": "名·自サ",
+    "examples": [
+      {
+        "jp": "食事をとる",
+        "cn": "吃法"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "食堂",
+    "kana": "しょくどう",
+    "meaning": "食堂，餐厅",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "資料",
+    "kana": "しりょう",
+    "meaning": "资料",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "資料を集あつ］める",
+        "cn": "收集资料"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "心配",
+    "kana": "しんぱい",
+    "meaning": "费心，操心；挂念，担心",
+    "level": "N5",
+    "part_of_speech": "名·他サ",
+    "examples": [
+      {
+        "jp": "試験しけん］を心配する",
+        "cn": "担心考试）、親［おや］に心配をかける（让父母担心"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "新聞",
+    "kana": "しんぶん",
+    "meaning": "报纸",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "新聞を見み］る",
+        "cn": "看报纸"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "水泳",
+    "kana": "すいえい",
+    "meaning": "游泳",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "生活",
+    "kana": "せいかつ",
+    "meaning": "生活",
+    "level": "N5",
+    "part_of_speech": "名·自サ",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "生徒",
+    "kana": "せいと",
+    "meaning": "学生",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "背広",
+    "kana": "せびろ",
+    "meaning": "（男式）西装",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "先月",
+    "kana": "せんげつ",
+    "meaning": "上个月",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "先週",
+    "kana": "せんしゅう",
+    "meaning": "上周",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "洗濯",
+    "kana": "せんたく",
+    "meaning": "洗衣服",
+    "level": "N5",
+    "part_of_speech": "名·他サ",
+    "examples": [
+      {
+        "jp": "洗濯機せんたくき］",
+        "cn": "洗衣机"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "掃除",
+    "kana": "そうじ",
+    "meaning": "扫除，打扫",
+    "level": "N5",
+    "part_of_speech": "名·他サ",
+    "examples": [
+      {
+        "jp": "庭にわ］を掃除する",
+        "cn": "打扫院子"
+      },
+      {
+        "jp": "大掃除おおそうじ］",
+        "cn": "大扫除"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "祖父",
+    "kana": "そふ",
+    "meaning": "祖父",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "祖母",
+    "kana": "そぼ",
+    "meaning": "祖母",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "空",
+    "kana": "そら",
+    "meaning": "天空",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "大学",
+    "kana": "だいがく",
+    "meaning": "大学",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "大使館",
+    "kana": "たいしかん",
+    "meaning": "大使馆",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③"
+  },
+  {
+    "word": "台所",
+    "kana": "だいどころ",
+    "meaning": "厨房",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "建物",
+    "kana": "たてもの",
+    "meaning": "建筑物",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②③"
+  },
+  {
+    "word": "棚",
+    "kana": "たな",
+    "meaning": "架子",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "本棚ほんだな］",
+        "cn": "书架"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "楽しみ",
+    "kana": "たのしみ",
+    "meaning": "愉快，乐趣",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "たばこを吸す］う",
+        "cn": "吸烟，抽烟"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③④"
+  },
+  {
+    "word": "卵",
+    "kana": "たまご",
+    "meaning": "鸡蛋",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②⓪"
+  },
+  {
+    "word": "近く",
+    "kana": "ちかく",
+    "meaning": "近处，附近",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "遠くとおく］",
+        "cn": "远处"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②①"
+  },
+  {
+    "word": "地下鉄",
+    "kana": "ちかてつ",
+    "meaning": "地铁",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "地図",
+    "kana": "ちず",
+    "meaning": "地图",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "茶色",
+    "kana": "ちゃいろ",
+    "meaning": "褐色",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "茶碗",
+    "kana": "ちゃわん",
+    "meaning": "茶碗，饭碗",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "注文",
+    "kana": "ちゅうもん",
+    "meaning": "点（餐），订购；要求",
+    "level": "N5",
+    "part_of_speech": "名·他サ",
+    "examples": [
+      {
+        "jp": "料理りょうり］を注文する",
+        "cn": "点菜"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "次",
+    "kana": "つぎ",
+    "meaning": "其次，下一个",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "次の日ひ］",
+        "cn": "第二天，翌日"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "机",
+    "kana": "つくえ",
+    "meaning": "书桌，桌子",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "妻",
+    "kana": "つま",
+    "meaning": "妻子",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "手",
+    "kana": "て",
+    "meaning": "手，胳膊",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "手を洗あら］う",
+        "cn": "洗手"
+      }
+    ],
+    "collocations": [
+      "左手［ひだりて］（左手）、右手［みぎて］（右手）·29·"
+    ],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "手紙",
+    "kana": "てがみ",
+    "meaning": "信，信件",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "手紙を書か］く",
+        "cn": "写信"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "出口",
+    "kana": "でぐち",
+    "meaning": "出口",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "入り口いりぐち］",
+        "cn": "入口"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "電気",
+    "kana": "でんき",
+    "meaning": "电；电灯",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "電気を消け］す",
+        "cn": "关灯"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "戸",
+    "kana": "と",
+    "meaning": "门",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "動物",
+    "kana": "どうぶつ",
+    "meaning": "动物",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "動物園どうぶつえん］",
+        "cn": "动物园"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "十",
+    "kana": "とお",
+    "meaning": "十，十个；十岁",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "十日",
+    "kana": "とおか",
+    "meaning": "十号，十日",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "時計",
+    "kana": "とけい",
+    "meaning": "钟表",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "腕時計うでどけい］",
+        "cn": "手表）、目覚まし時計［めざましどけい］（闹钟"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "所",
+    "kana": "ところ",
+    "meaning": "场所，地点；处，部分；部位，位置",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "年",
+    "kana": "とし",
+    "meaning": "年；年龄；年代，岁月",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "新あたら］しい年を迎むか］える",
+        "cn": "迎接新的一年）、年をとる（上年纪"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "図書館",
+    "kana": "としょかん",
+    "meaning": "图书馆",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "図書室としょしつ］",
+        "cn": "图书室"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "隣",
+    "kana": "となり",
+    "meaning": "邻居；旁边，隔壁",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "隣の席せき］",
+        "cn": "旁边的座位"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "鳥",
+    "kana": "とり",
+    "meaning": "鸟",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "焼き鳥やきとり］",
+        "cn": "烤鸡肉串"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "鳥肉",
+    "kana": "とりにく",
+    "meaning": "鸡肉",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "七",
+    "kana": "なな",
+    "meaning": "七",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "七つ",
+    "kana": "ななつ",
+    "meaning": "七，七个；七岁",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "七日",
+    "kana": "なのか",
+    "meaning": "七号，七日",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "肉",
+    "kana": "にく",
+    "meaning": "肉",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "西",
+    "kana": "にし",
+    "meaning": "西",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "日本人",
+    "kana": "にほんじん",
+    "meaning": "日本人",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "④"
+  },
+  {
+    "word": "荷物",
+    "kana": "にもつ",
+    "meaning": "行李，货物",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "庭",
+    "kana": "にわ",
+    "meaning": "庭院",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "猫",
+    "kana": "ねこ",
+    "meaning": "猫",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "歯",
+    "kana": "は",
+    "meaning": "牙齿",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "歯を磨みが］く",
+        "cn": "刷牙"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "灰皿",
+    "kana": "はいざら",
+    "meaning": "烟灰缸",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "葉書",
+    "kana": "はがき",
+    "meaning": "明信片",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "葉書を出だ］す",
+        "cn": "寄明信片"
+      },
+      {
+        "jp": "絵葉書えはがき］",
+        "cn": "美术明信片"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "箱",
+    "kana": "はこ",
+    "meaning": "盒子，箱子",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "橋",
+    "kana": "はし",
+    "meaning": "桥",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "橋を架か］ける",
+        "cn": "架桥）、橋を渡［わた］る（过桥"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "箸",
+    "kana": "はし",
+    "meaning": "筷子",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "箸をつける",
+        "cn": "动筷子）、箸で野菜［やさい］をつまむ（用筷子夹菜"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "初め／始め",
+    "kana": "はじめ",
+    "meaning": "开始，开头；最初",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "年とし］の初め",
+        "cn": "年初"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "場所",
+    "kana": "ばしょ",
+    "meaning": "场所，地点",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "二十歳",
+    "kana": "はたち",
+    "meaning": "二十岁",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "二十日",
+    "kana": "はつか",
+    "meaning": "20号，20日",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "鼻",
+    "kana": "はな",
+    "meaning": "鼻子",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "花",
+    "kana": "はな",
+    "meaning": "花",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "花が咲さ］く",
+        "cn": "花开"
+      }
+    ],
+    "collocations": [
+      "花見［はなみ］［赏（樱）花］"
+    ],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "話",
+    "kana": "はなし",
+    "meaning": "话，说话，谈话",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③"
+  },
+  {
+    "word": "晩",
+    "kana": "ばん",
+    "meaning": "晚上，夜里",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "朝あさ］から晩まで",
+        "cn": "从早到晚"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "番号",
+    "kana": "ばんごう",
+    "meaning": "号码",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③"
+  },
+  {
+    "word": "半分",
+    "kana": "はんぶん",
+    "meaning": "一半，半个",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③"
+  },
+  {
+    "word": "東",
+    "kana": "ひがし",
+    "meaning": "东，东边",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪③"
+  },
+  {
+    "word": "飛行機",
+    "kana": "ひこうき",
+    "meaning": "飞机",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "豚肉",
+    "kana": "ぶたにく",
+    "meaning": "猪肉",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "一月",
+    "kana": "ひとつき",
+    "meaning": "一个月",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "一人",
+    "kana": "ひとり",
+    "meaning": "一个人",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "暇",
+    "kana": "ひま",
+    "meaning": "空闲，时间，工夫",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "暇がある",
+        "cn": "有空闲）、暇がかかる（费工夫）、暇をつぶす（消磨时间"
+      },
+      {
+        "jp": "暇つぶし",
+        "cn": "消磨时间"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "百点",
+    "kana": "ひゃくてん",
+    "meaning": "一百分，满分",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "④"
+  },
+  {
+    "word": "病気",
+    "kana": "びょうき",
+    "meaning": "病，疾病",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "病気になる",
+        "cn": "生病）、病気にかかる（患病"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "平仮名",
+    "kana": "ひらがな",
+    "meaning": "平假名",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪③"
+  },
+  {
+    "word": "封筒",
+    "kana": "ふうとう",
+    "meaning": "信封",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "服",
+    "kana": "ふく",
+    "meaning": "衣服",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "服を着き］る",
+        "cn": "穿衣服）、服を脱［ぬ］ぐ（脱衣服"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "二人",
+    "kana": "ふたり",
+    "meaning": "两个人",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③"
+  },
+  {
+    "word": "二日",
+    "kana": "ふつか",
+    "meaning": "二号，二日",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "船",
+    "kana": "ふね",
+    "meaning": "船",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "船に乗の］る",
+        "cn": "乘船）、船で行［い］く（坐船去"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "勉強",
+    "kana": "べんきょう",
+    "meaning": "学习",
+    "level": "N5",
+    "part_of_speech": "名・自他サ",
+    "examples": [
+      {
+        "jp": "数学すうがく］を勉強する",
+        "cn": "学习数学"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "方",
+    "kana": "ほう",
+    "meaning": "方向；方面；类型",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "AよりBのほうが～",
+        "cn": "与A相比还是B比较……"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "帽子",
+    "kana": "ぼうし",
+    "meaning": "帽子",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "帽子をかぶる",
+        "cn": "戴帽子"
+      },
+      {
+        "jp": "ほかの人ひと］",
+        "cn": "其他人"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "本棚",
+    "kana": "ほんだな",
+    "meaning": "书架",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "本当",
+    "kana": "ほんとう",
+    "meaning": "真的",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "本当の話はなし］",
+        "cn": "真话"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "毎朝",
+    "kana": "まいあさ",
+    "meaning": "每天早上",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①⓪"
+  },
+  {
+    "word": "毎週",
+    "kana": "まいしゅう",
+    "meaning": "每周",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "毎晩",
+    "kana": "まいばん",
+    "meaning": "每天晚上",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①⓪"
+  },
+  {
+    "word": "町",
+    "kana": "まち",
+    "meaning": "城，镇，城市",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "窓",
+    "kana": "まど",
+    "meaning": "窗户",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "窓を開あ］ける",
+        "cn": "开窗"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "道",
+    "kana": "みち",
+    "meaning": "道路",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "道を尋たず］ねる",
+        "cn": "问路）、道に迷［まよ］う（迷路"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "三日",
+    "kana": "みっか",
+    "meaning": "三号，三日",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "緑",
+    "kana": "みどり",
+    "meaning": "绿，绿色",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "南",
+    "kana": "みなみ",
+    "meaning": "南",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "南向む］き",
+        "cn": "朝南"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "耳",
+    "kana": "みみ",
+    "meaning": "耳朵",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "六日",
+    "kana": "むいか",
+    "meaning": "六号，六日",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "向こう",
+    "kana": "むこう",
+    "meaning": "对面，正面，前方；那边",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "向こうの家いえ］",
+        "cn": "对面的房子"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②⓪"
+  },
+  {
+    "word": "六つ",
+    "kana": "むっつ",
+    "meaning": "六，六个；六岁",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③"
+  },
+  {
+    "word": "目",
+    "kana": "め",
+    "meaning": "眼睛",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "目が悪わる］い",
+        "cn": "视力不好"
+      },
+      {
+        "jp": "めがねをかける",
+        "cn": "戴眼镜）、めがねをはずす（摘下眼镜"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "物",
+    "kana": "もの",
+    "meaning": "物品，东西",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "物を大切たいせつ］にする",
+        "cn": "爱惜物品"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②⓪"
+  },
+  {
+    "word": "門",
+    "kana": "もん",
+    "meaning": "门",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "問題",
+    "kana": "もんだい",
+    "meaning": "题，问题",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "問題を解と］く",
+        "cn": "解题"
+      },
+      {
+        "jp": "練習れんしゅう］問題",
+        "cn": "练习题"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "八百屋",
+    "kana": "やおや",
+    "meaning": "菜店",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "野菜",
+    "kana": "やさい",
+    "meaning": "蔬菜",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "休み",
+    "kana": "やすみ",
+    "meaning": "休息；休假，假日",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "休みをとる",
+        "cn": "请假"
+      },
+      {
+        "jp": "夏なつ］休み",
+        "cn": "暑假）、冬［ふゆ］休み（寒假"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③"
+  },
+  {
+    "word": "八つ",
+    "kana": "やっつ",
+    "meaning": "八，八个；八岁",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "りんごを八つやっつ］買か］う",
+        "cn": "买八个苹果"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③"
+  },
+  {
+    "word": "山",
+    "kana": "やま",
+    "meaning": "山",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "山に登のぼ］る",
+        "cn": "爬山"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "夕方",
+    "kana": "ゆうがた",
+    "meaning": "傍晚",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "夕飯",
+    "kana": "ゆうはん",
+    "meaning": "晚饭",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "夕飯を食た］べる",
+        "cn": "吃晚饭"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "雪",
+    "kana": "ゆき",
+    "meaning": "雪",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "雪が降ふ］る",
+        "cn": "下雪"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "八日",
+    "kana": "ようか",
+    "meaning": "八号，八日",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "洋服",
+    "kana": "ようふく",
+    "meaning": "(西式)衣服",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "和服わふく］",
+        "cn": "和服"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "横",
+    "kana": "よこ",
+    "meaning": "横；侧面；旁边",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [
+      {
+        "jp": "机つくえ］の横におく",
+        "cn": "放在桌子旁边"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "四つ",
+    "kana": "よっつ",
+    "meaning": "四，四个；四岁",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③"
+  },
+  {
+    "word": "来月",
+    "kana": "らいげつ",
+    "meaning": "下个月",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "来週",
+    "kana": "らいしゅう",
+    "meaning": "下周",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "来年",
+    "kana": "らいねん",
+    "meaning": "明年",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "両親",
+    "kana": "りょうしん",
+    "meaning": "父母，双亲",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "料理",
+    "kana": "りょうり",
+    "meaning": "烹饪；菜肴，饭菜",
+    "level": "N5",
+    "part_of_speech": "名·他サ",
+    "examples": [
+      {
+        "jp": "家庭かてい］料理",
+        "cn": "家常菜"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "旅行",
+    "kana": "りょこう",
+    "meaning": "旅行",
+    "level": "N5",
+    "part_of_speech": "名·自サ",
+    "examples": [
+      {
+        "jp": "海外かいがい］旅行",
+        "cn": "海外旅行"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "冷蔵庫",
+    "kana": "れいぞうこ",
+    "meaning": "电冰箱",
+    "level": "N5",
+    "part_of_speech": "名",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③"
+  },
+  {
+    "word": "練習",
+    "kana": "れんしゅう",
+    "meaning": "练习",
+    "level": "N5",
+    "part_of_speech": "名·他サ",
+    "examples": [
+      {
+        "jp": "練習問題もんだい］",
+        "cn": "练习题"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "誰",
+    "kana": "だれ",
+    "meaning": "谁",
+    "level": "N5",
+    "part_of_speech": "代",
+    "examples": [
+      {
+        "jp": "失礼「しつれい」ですが、どちらさまですか",
+        "cn": "冒昧问一下，您是哪位？"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "自分",
+    "kana": "じぶん",
+    "meaning": "自己，自身；我",
+    "level": "N5",
+    "part_of_speech": "代",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "僕",
+    "kana": "ぼく",
+    "meaning": "（男性自称）我",
+    "level": "N5",
+    "part_of_speech": "代",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "私",
+    "kana": "わたくし",
+    "meaning": "（比「わたし」郑重的自称）我",
+    "level": "N5",
+    "part_of_speech": "代",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "上がる",
+    "kana": "あがる",
+    "meaning": "上，登；提高，上升",
+    "level": "N5",
+    "part_of_speech": "自五",
+    "examples": [
+      {
+        "jp": "階段かいだん］を上がる",
+        "cn": "上楼梯）、物価［ぶっか］が上がる（物价上涨"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "開く",
+    "kana": "あく",
+    "meaning": "打开；开张",
+    "level": "N5",
+    "part_of_speech": "自五",
+    "examples": [
+      {
+        "jp": "ドアが開く",
+        "cn": "门开了"
+      },
+      {
+        "jp": "閉し］まる",
+        "cn": "关闭；打烊"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "開ける",
+    "kana": "あける",
+    "meaning": "打开，翻开；开张",
+    "level": "N5",
+    "part_of_speech": "他一",
+    "examples": [
+      {
+        "jp": "ドアを開ける",
+        "cn": "开门"
+      },
+      {
+        "jp": "閉し］める ",
+        "cn": "关闭，合上；打烊"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "上げる",
+    "kana": "あげる",
+    "meaning": "举高；提高",
+    "level": "N5",
+    "part_of_speech": "他一",
+    "examples": [
+      {
+        "jp": "手て］を上げる",
+        "cn": "举手"
+      },
+      {
+        "jp": "プレゼントをあげる",
+        "cn": "赠送礼物"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "遊ぶ",
+    "kana": "あそぶ",
+    "meaning": "玩耍",
+    "level": "N5",
+    "part_of_speech": "自五",
+    "examples": [
+      {
+        "jp": "公園こうえん］で遊ぶ",
+        "cn": "在公园游玩"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③⓪"
+  },
+  {
+    "word": "浴びる",
+    "kana": "あびる",
+    "meaning": "淋，洗浴",
+    "level": "N5",
+    "part_of_speech": "他上一",
+    "examples": [
+      {
+        "jp": "シャワーを浴あ］びる",
+        "cn": "洗淋浴"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③⓪"
+  },
+  {
+    "word": "洗う",
+    "kana": "あらう",
+    "meaning": "洗",
+    "level": "N5",
+    "part_of_speech": "他五",
+    "examples": [
+      {
+        "jp": "顔かお］を洗う",
+        "cn": "洗脸"
+      },
+      {
+        "jp": "庭にわ］には池いけ］がある",
+        "cn": "院子里有个池塘）、本社［ほんしゃ］は東京［とうきょう］にある（总公司在东京"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "歩く",
+    "kana": "あるく",
+    "meaning": "走，步行",
+    "level": "N5",
+    "part_of_speech": "自五",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "言う",
+    "kana": "いう",
+    "meaning": "说，讲；称作，叫做",
+    "level": "N5",
+    "part_of_speech": "自他五",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "要る",
+    "kana": "いる",
+    "meaning": "要，需要",
+    "level": "N5",
+    "part_of_speech": "自五",
+    "examples": [
+      {
+        "jp": "金かね］が要る",
+        "cn": "需要钱"
+      },
+      {
+        "jp": "家いえ］にいる",
+        "cn": "待在家里）、わたしは子［こ］どもがふたりいます（我有两个孩子"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "入れる",
+    "kana": "いれる",
+    "meaning": "装，放入；集中；倒（茶、咖啡等）",
+    "level": "N5",
+    "part_of_speech": "他下一",
+    "examples": [
+      {
+        "jp": "冷蔵庫れいぞうこ］に入れる",
+        "cn": "放入冰箱）、お茶［ちゃ］を入れる（泡茶，沏茶"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③⓪"
+  },
+  {
+    "word": "歌う",
+    "kana": "うたう",
+    "meaning": "唱歌",
+    "level": "N5",
+    "part_of_speech": "他五",
+    "examples": [
+      {
+        "jp": "歌うた］を歌うた］う",
+        "cn": "唱歌"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "生まれる",
+    "kana": "うまれる",
+    "meaning": "诞生，娩出；产生，新成立",
+    "level": "N5",
+    "part_of_speech": "自一",
+    "examples": [
+      {
+        "jp": "子こ］どもが生まれる",
+        "cn": "孩子诞生"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "売る",
+    "kana": "うる",
+    "meaning": "卖，销售",
+    "level": "N5",
+    "part_of_speech": "他五",
+    "examples": [
+      {
+        "jp": "商品しょうひん］を売る",
+        "cn": "销售商品"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "起きる",
+    "kana": "おきる",
+    "meaning": "起床；不睡觉；起身，站起来；发生，产生",
+    "level": "N5",
+    "part_of_speech": "自上一",
+    "examples": [
+      {
+        "jp": "6時ろくじ］に起きる",
+        "cn": "6点起床"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "置く",
+    "kana": "おく",
+    "meaning": "放，搁，放置",
+    "level": "N5",
+    "part_of_speech": "他五",
+    "examples": [
+      {
+        "jp": "荷物にもつ］を置く",
+        "cn": "放行李"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "教える",
+    "kana": "おしえる",
+    "meaning": "教，传授；告诉，指点",
+    "level": "N5",
+    "part_of_speech": "他下一",
+    "examples": [
+      {
+        "jp": "英語えいご］を教える",
+        "cn": "教英语）、秘密［ひみつ］を教える（告诉秘密"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "④⓪"
+  },
+  {
+    "word": "押す",
+    "kana": "おす",
+    "meaning": "按，压，摁；推，挤",
+    "level": "N5",
+    "part_of_speech": "他五",
+    "examples": [
+      {
+        "jp": "ボタンを押す",
+        "cn": "按按钮"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "覚える",
+    "kana": "おぼえる",
+    "meaning": "记住",
+    "level": "N5",
+    "part_of_speech": "他下一",
+    "examples": [
+      {
+        "jp": "新あたら］しい言葉ことば］を覚おぼ］える",
+        "cn": "记新单词"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③"
+  },
+  {
+    "word": "思う",
+    "kana": "おもう",
+    "meaning": "想，认为",
+    "level": "N5",
+    "part_of_speech": "他五",
+    "examples": [
+      {
+        "jp": "これでよいと思う",
+        "cn": "我觉得这样就可以"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "泳ぐ",
+    "kana": "およぐ",
+    "meaning": "游，游泳",
+    "level": "N5",
+    "part_of_speech": "自五",
+    "examples": [
+      {
+        "jp": "海うみ］で泳ぐ",
+        "cn": "在海里游泳）、魚［さかな］が川［かわ］で泳ぐ（鱼在河里游"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "降りる",
+    "kana": "おりる",
+    "meaning": "下（楼），下（车），降落",
+    "level": "N5",
+    "part_of_speech": "自一",
+    "examples": [
+      {
+        "jp": "電車でんしゃ］を／から降りる",
+        "cn": "下电车"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "終わる",
+    "kana": "おわる",
+    "meaning": "完，结束",
+    "level": "N5",
+    "part_of_speech": "自五",
+    "examples": [
+      {
+        "jp": "夏休みなつやすみ］が終わる",
+        "cn": "暑假结束"
+      },
+      {
+        "jp": "始はじ］まる",
+        "cn": "开始"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "返す",
+    "kana": "かえす",
+    "meaning": "归还，还原",
+    "level": "N5",
+    "part_of_speech": "他五",
+    "examples": [
+      {
+        "jp": "贈り物おくりもの］を返す",
+        "cn": "退还礼物）、借金［しゃっきん］を返す（还钱"
+      },
+      {
+        "jp": "白紙はくし］に返す",
+        "cn": "恢复原状；从头做起"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "帰る",
+    "kana": "かえる",
+    "meaning": "返回，回到",
+    "level": "N5",
+    "part_of_speech": "自五",
+    "examples": [
+      {
+        "jp": "家いえ］に帰る",
+        "cn": "回家）、ふるさとに帰る（回乡"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "掛かる",
+    "kana": "かかる",
+    "meaning": "花费，需要",
+    "level": "N5",
+    "part_of_speech": "自五",
+    "examples": [
+      {
+        "jp": "お金かね］がかかる",
+        "cn": "需要花一些钱）、時間［じかん］がかかる（需要花一些时间"
+      },
+      {
+        "jp": "気き］にかかる",
+        "cn": "担心，挂念"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "掛ける",
+    "kana": "かける",
+    "meaning": "花费，需要；打（电话）；戴（眼镜）",
+    "level": "N5",
+    "part_of_speech": "他下一",
+    "examples": [
+      {
+        "jp": "時間じかん］をかける",
+        "cn": "花时间）、電話［でんわ］をかける（打电话）、めがねをかける（戴眼镜"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "貸す",
+    "kana": "かす",
+    "meaning": "借出，借给",
+    "level": "N5",
+    "part_of_speech": "他五",
+    "examples": [
+      {
+        "jp": "金かね］を貸す",
+        "cn": "借钱给别人"
+      },
+      {
+        "jp": "帽子ぼうし］をかぶる",
+        "cn": "戴帽子"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "借りる",
+    "kana": "かりる",
+    "meaning": "借（钱、东西等）",
+    "level": "N5",
+    "part_of_speech": "他上一",
+    "examples": [
+      {
+        "jp": "本ほん］を借りる",
+        "cn": "向别人借书"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "考える",
+    "kana": "かんがえる",
+    "meaning": "想，思考",
+    "level": "N5",
+    "part_of_speech": "他下一",
+    "examples": [
+      {
+        "jp": "将来しょうらい］を考える",
+        "cn": "考虑将来）、方法［ほうほう］を考える（想办法"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "④③"
+  },
+  {
+    "word": "消える",
+    "kana": "きえる",
+    "meaning": "熄灭；消失",
+    "level": "N5",
+    "part_of_speech": "自下一",
+    "examples": [
+      {
+        "jp": "火ひ］が消える",
+        "cn": "火熄灭）、痛［いた］みが消える（疼痛消失"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "決まる",
+    "kana": "きまる",
+    "meaning": "定，决定",
+    "level": "N5",
+    "part_of_speech": "自五",
+    "examples": [
+      {
+        "jp": "考かんが］えが決まる",
+        "cn": "主意已定）、勝負［しょうぶ］が決まる（胜负已定"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "決める",
+    "kana": "きめる",
+    "meaning": "决定",
+    "level": "N5",
+    "part_of_speech": "他下一",
+    "examples": [
+      {
+        "jp": "帰国きこく］を決める",
+        "cn": "决定回国"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "着る",
+    "kana": "きる",
+    "meaning": "穿（衣服）",
+    "level": "N5",
+    "part_of_speech": "他上一",
+    "examples": [
+      {
+        "jp": "服ふく］を着る",
+        "cn": "穿衣服"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "切る",
+    "kana": "きる",
+    "meaning": "切，割，砍",
+    "level": "N5",
+    "part_of_speech": "他五",
+    "examples": [
+      {
+        "jp": "ナイフでパンを切る",
+        "cn": "用刀切面包"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "消す",
+    "kana": "けす",
+    "meaning": "を消す（灭火）、テレビを消す（关电视）",
+    "level": "N5",
+    "part_of_speech": "ひ",
+    "examples": [
+      {
+        "jp": "消しゴム",
+        "cn": "橡皮"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "答える",
+    "kana": "こたえる",
+    "meaning": "回答，答复",
+    "level": "N5",
+    "part_of_speech": "自下一",
+    "examples": [
+      {
+        "jp": "質問しつもん］に答える",
+        "cn": "回答提问"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③②"
+  },
+  {
+    "word": "困る",
+    "kana": "こまる",
+    "meaning": "为难，苦恼",
+    "level": "N5",
+    "part_of_speech": "自五",
+    "examples": [
+      {
+        "jp": "返事へんじ］に困る",
+        "cn": "不好回答"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "咲く",
+    "kana": "さく",
+    "meaning": "花开，绽放",
+    "level": "N5",
+    "part_of_speech": "自五",
+    "examples": [
+      {
+        "jp": "花はな］が咲く",
+        "cn": "花开"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "死ぬ",
+    "kana": "しぬ",
+    "meaning": "死",
+    "level": "N5",
+    "part_of_speech": "自五",
+    "examples": [
+      {
+        "jp": "病気びょうき］で死ぬ",
+        "cn": "死于疾病"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "閉まる",
+    "kana": "しまる",
+    "meaning": "（门、窗等）关闭；关门，停止营业",
+    "level": "N5",
+    "part_of_speech": "自五",
+    "examples": [
+      {
+        "jp": "ドアが閉まる",
+        "cn": "门关着）、店［みせ］が閉まる（商店停止营业"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "閉める",
+    "kana": "しめる",
+    "meaning": "关（门、窗等）；关门，打烊",
+    "level": "N5",
+    "part_of_speech": "他下一",
+    "examples": [
+      {
+        "jp": "窓まど］を閉める",
+        "cn": "关窗）、店［みせ］を閉める（歇业"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "締める",
+    "kana": "しめる",
+    "meaning": "系紧，勒紧",
+    "level": "N5",
+    "part_of_speech": "他下一",
+    "examples": [
+      {
+        "jp": "シートベルトを締める",
+        "cn": "系安全带）、ネクタイを締める（系领带"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "調べる",
+    "kana": "しらべる",
+    "meaning": "调查，查找",
+    "level": "N5",
+    "part_of_speech": "他下一",
+    "examples": [
+      {
+        "jp": "原因げんいん］を調べる",
+        "cn": "查找原因"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③"
+  },
+  {
+    "word": "吸う",
+    "kana": "すう",
+    "meaning": "吸入，吸收",
+    "level": "N5",
+    "part_of_speech": "他五",
+    "examples": [
+      {
+        "jp": "タバコを吸す］う",
+        "cn": "吸烟"
+      },
+      {
+        "jp": "おなかがすく",
+        "cn": "肚子饿）、電車［でんしゃ］がすく（电车很空"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "住む",
+    "kana": "すむ",
+    "meaning": "住，居住",
+    "level": "N5",
+    "part_of_speech": "自五",
+    "examples": [
+      {
+        "jp": "東京とうきょう］に住む",
+        "cn": "住在东京"
+      },
+      {
+        "jp": "勉強べんきょう］をする",
+        "cn": "学习"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "座る",
+    "kana": "すわる",
+    "meaning": "坐",
+    "level": "N5",
+    "part_of_speech": "自五",
+    "examples": [
+      {
+        "jp": "畳たたみ］に座る",
+        "cn": "坐在榻榻米上"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "出す",
+    "kana": "だす",
+    "meaning": "送出；提供，提出",
+    "level": "N5",
+    "part_of_speech": "他五",
+    "examples": [
+      {
+        "jp": "手紙てがみ］を出す",
+        "cn": "寄信）、レポートを出す（提交报告"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "立つ",
+    "kana": "たつ",
+    "meaning": "站，立",
+    "level": "N5",
+    "part_of_speech": "自五",
+    "examples": [
+      {
+        "jp": "席せき］を立つ",
+        "cn": "离席"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "頼む",
+    "kana": "たのむ",
+    "meaning": "委托，请求；靠，依赖",
+    "level": "N5",
+    "part_of_speech": "他五",
+    "examples": [
+      {
+        "jp": "借金しゃっきん］を頼む",
+        "cn": "请求借钱"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "違う",
+    "kana": "ちがう",
+    "meaning": "不同，有差异；错，不对",
+    "level": "N5",
+    "part_of_speech": "自五",
+    "examples": [
+      {
+        "jp": "意見いけん］が違う",
+        "cn": "意见不同）、答［こた］えが違う（答案不对"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "使う",
+    "kana": "つかう",
+    "meaning": "用，使用",
+    "level": "N5",
+    "part_of_speech": "他五",
+    "examples": [
+      {
+        "jp": "道具どうぐ］を使う",
+        "cn": "使用工具"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "疲れる",
+    "kana": "つかれる",
+    "meaning": "累，疲劳",
+    "level": "N5",
+    "part_of_speech": "自下一",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③"
+  },
+  {
+    "word": "着く",
+    "kana": "つく",
+    "meaning": "到达",
+    "level": "N5",
+    "part_of_speech": "自五",
+    "examples": [
+      {
+        "jp": "東京とうきょう］に着く",
+        "cn": "到达东京"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①②"
+  },
+  {
+    "word": "作る",
+    "kana": "つくる",
+    "meaning": "做，造",
+    "level": "N5",
+    "part_of_speech": "他五",
+    "examples": [
+      {
+        "jp": "料理りょうり］を作る",
+        "cn": "做菜"
+      },
+      {
+        "jp": "電気でんき］をつける",
+        "cn": "开灯）、ラジオをつける（打开收音机"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "勤める",
+    "kana": "つとめる",
+    "meaning": "上班，工作",
+    "level": "N5",
+    "part_of_speech": "他下一",
+    "examples": [
+      {
+        "jp": "会社かいしゃ］に勤める",
+        "cn": "在公司上班"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③"
+  },
+  {
+    "word": "出かける",
+    "kana": "でかける",
+    "meaning": "外出",
+    "level": "N5",
+    "part_of_speech": "自下一",
+    "examples": [
+      {
+        "jp": "買い物かいもの］に出かける",
+        "cn": "出去买东西"
+      },
+      {
+        "jp": "宿題しゅくだい］ができる",
+        "cn": "完成作业）、ビルができる（大厦建成）、友［とも］だちができる（交上朋友"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "手伝う",
+    "kana": "てつだう",
+    "meaning": "帮忙，帮助",
+    "level": "N5",
+    "part_of_speech": "他五",
+    "examples": [
+      {
+        "jp": "家事かじ］を手伝う",
+        "cn": "帮忙做家务"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③"
+  },
+  {
+    "word": "出る",
+    "kana": "でる",
+    "meaning": "离开；出席；毕业",
+    "level": "N5",
+    "part_of_speech": "自下一",
+    "examples": [
+      {
+        "jp": "教室きょうしつ］を出る",
+        "cn": "离开教室）、会議［かいぎ］に出る（出席会议）、大学［だいがく］を出る（大学毕业"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "届く",
+    "kana": "とどく",
+    "meaning": "送达；够到（某一地方）",
+    "level": "N5",
+    "part_of_speech": "自五",
+    "examples": [
+      {
+        "jp": "手紙てがみ］が届く",
+        "cn": "信件送达）、手［て］が届く（手能够到"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "飛ぶ",
+    "kana": "とぶ",
+    "meaning": "飞，飞行，飞翔",
+    "level": "N5",
+    "part_of_speech": "自五",
+    "examples": [
+      {
+        "jp": "鳥とり］が空そら］を飛ぶ",
+        "cn": "鸟在天上飞"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "泊まる",
+    "kana": "とまる",
+    "meaning": "停泊；住宿，投宿",
+    "level": "N5",
+    "part_of_speech": "自五",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③"
+  },
+  {
+    "word": "取る",
+    "kana": "とる",
+    "meaning": "拿，取；上（年纪）；接受，采纳",
+    "level": "N5",
+    "part_of_speech": "他五",
+    "examples": [
+      {
+        "jp": "物もの］を取る",
+        "cn": "拿东西）、年をとる（上年纪）、責任［せきにん］を取る（承担责任"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "撮る",
+    "kana": "とる",
+    "meaning": "拍摄，照相",
+    "level": "N5",
+    "part_of_speech": "他五",
+    "examples": [
+      {
+        "jp": "写真しゃしん］をとる",
+        "cn": "照相"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "鳴く",
+    "kana": "なく",
+    "meaning": "啼，鸣叫",
+    "level": "N5",
+    "part_of_speech": "自五",
+    "examples": [
+      {
+        "jp": "鳥とり］が鳴く",
+        "cn": "鸟啼）、虫［むし］が鳴く（虫鸣"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "習う",
+    "kana": "ならう",
+    "meaning": "学习",
+    "level": "N5",
+    "part_of_speech": "他五",
+    "examples": [
+      {
+        "jp": "日本語にほんご］を習う",
+        "cn": "学日语"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "並ぶ",
+    "kana": "ならぶ",
+    "meaning": "排（队）；匹敌，比得上",
+    "level": "N5",
+    "part_of_speech": "自五",
+    "examples": [
+      {
+        "jp": "1列いちれつ］に並ぶ",
+        "cn": "排成一行）、商店［しょうてん］が並んでいる（商店林立"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "並べる",
+    "kana": "ならべる",
+    "meaning": "排列，摆放；比较，一一列举",
+    "level": "N5",
+    "part_of_speech": "他下一",
+    "examples": [
+      {
+        "jp": "本棚ほんだな］に本ほん］を並べる",
+        "cn": "往书架上摆书"
+      },
+      {
+        "jp": "美うつく］しくなる",
+        "cn": "变美）、夏［なつ］になる（夏天来临"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "脱ぐ",
+    "kana": "ぬぐ",
+    "meaning": "脱掉",
+    "level": "N5",
+    "part_of_speech": "他五",
+    "examples": [
+      {
+        "jp": "靴くつ］を脱ぐ",
+        "cn": "脱鞋"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "寝る",
+    "kana": "ねる",
+    "meaning": "睡觉；躺下",
+    "level": "N5",
+    "part_of_speech": "自下一",
+    "examples": [
+      {
+        "jp": "ぐっすり寝る",
+        "cn": "熟睡）、寝ながら本［ほん］を読［よ］む（躺着看书"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "登る",
+    "kana": "のぼる",
+    "meaning": "登，爬",
+    "level": "N5",
+    "part_of_speech": "自五",
+    "examples": [
+      {
+        "jp": "山やま］を登る",
+        "cn": "登山"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "乗る",
+    "kana": "のる",
+    "meaning": "乘坐",
+    "level": "N5",
+    "part_of_speech": "自五",
+    "examples": [
+      {
+        "jp": "電車でんしゃ］に乗る",
+        "cn": "乘坐电车"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "入る",
+    "kana": "はいる",
+    "meaning": "进入；装入；含有",
+    "level": "N5",
+    "part_of_speech": "自五",
+    "examples": [
+      {
+        "jp": "お風呂ふろ］に入る",
+        "cn": "泡澡）、部屋［へや］に入る（进入房间"
+      },
+      {
+        "jp": "くつをはく",
+        "cn": "穿鞋）、ズボンをはく（穿裤子"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "始まる",
+    "kana": "はじまる",
+    "meaning": "开始",
+    "level": "N5",
+    "part_of_speech": "自五",
+    "examples": [
+      {
+        "jp": "映画えいが］が始まる",
+        "cn": "电影开始放映"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "走る",
+    "kana": "はしる",
+    "meaning": "跑，奔跑",
+    "level": "N5",
+    "part_of_speech": "自五",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "働く",
+    "kana": "はたらく",
+    "meaning": "工作，劳动",
+    "level": "N5",
+    "part_of_speech": "自五",
+    "examples": [
+      {
+        "jp": "会社かいしゃ］で働く",
+        "cn": "在公司工作"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "払う",
+    "kana": "はらう",
+    "meaning": "支付，付款",
+    "level": "N5",
+    "part_of_speech": "他五",
+    "examples": [
+      {
+        "jp": "お金かね］を払う",
+        "cn": "付款"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "貼る",
+    "kana": "はる",
+    "meaning": "贴，粘，糊",
+    "level": "N5",
+    "part_of_speech": "他五",
+    "examples": [
+      {
+        "jp": "切手きって］を貼る",
+        "cn": "贴邮票"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②⓪"
+  },
+  {
+    "word": "晴れる",
+    "kana": "はれる",
+    "meaning": "（天）晴，（雨）停，（云）散",
+    "level": "N5",
+    "part_of_speech": "自下一",
+    "examples": [
+      {
+        "jp": "空そら］が晴れた",
+        "cn": "天晴了"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "弾く",
+    "kana": "ひく",
+    "meaning": "拉，弹奏",
+    "level": "N5",
+    "part_of_speech": "他五",
+    "examples": [
+      {
+        "jp": "ギターを弾ひ］く",
+        "cn": "弹吉他）、ピアノを弾［ひ］く（弹钢琴"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②⓪"
+  },
+  {
+    "word": "踏む",
+    "kana": "ふむ",
+    "meaning": "踩，踏",
+    "level": "N5",
+    "part_of_speech": "他五",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②⓪"
+  },
+  {
+    "word": "降る",
+    "kana": "ふる",
+    "meaning": "下（雨、雪等）",
+    "level": "N5",
+    "part_of_speech": "自五",
+    "examples": [
+      {
+        "jp": "雨あめ］が降る",
+        "cn": "下雨"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "待つ",
+    "kana": "まつ",
+    "meaning": "等，等待",
+    "level": "N5",
+    "part_of_speech": "他五",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "磨く",
+    "kana": "みがく",
+    "meaning": "刷(净),擦(亮),磨(光)",
+    "level": "N5",
+    "part_of_speech": "他五",
+    "examples": [
+      {
+        "jp": "歯は］を磨く",
+        "cn": "刷牙）、靴［くつ］を磨く（擦鞋"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "見せる",
+    "kana": "みせる",
+    "meaning": "给……看，出示",
+    "level": "N5",
+    "part_of_speech": "他下一",
+    "examples": [
+      {
+        "jp": "定期ていき］を見せる",
+        "cn": "出示月票"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "持つ",
+    "kana": "もつ",
+    "meaning": "持，拿；带，携带",
+    "level": "N5",
+    "part_of_speech": "他五",
+    "examples": [
+      {
+        "jp": "給料きゅうりょう］をもらう",
+        "cn": "领工资"
+      }
+    ],
+    "collocations": [
+      "荷物［にもつ］を持つ（拿行李）、弁当［べんとう］を持って来［く］る"
+    ],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "休む",
+    "kana": "やすむ",
+    "meaning": "歇，休息；睡觉，就寝；缺勤，缺席",
+    "level": "N5",
+    "part_of_speech": "自五",
+    "examples": [
+      {
+        "jp": "ゆっくり休む",
+        "cn": "好好休息"
+      },
+      {
+        "jp": "宿題しゅくだい］をやる",
+        "cn": "做作业）、ゲームをやる（玩游戏"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "呼ぶ",
+    "kana": "よぶ",
+    "meaning": "叫，喊；叫来；邀请；叫做",
+    "level": "N5",
+    "part_of_speech": "他五",
+    "examples": [
+      {
+        "jp": "タクシーを呼ぶ",
+        "cn": "叫出租车"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "分かる",
+    "kana": "わかる",
+    "meaning": "知道，清楚；懂，会，理解",
+    "level": "N5",
+    "part_of_speech": "自五",
+    "examples": [
+      {
+        "jp": "英語えいご］が分かる",
+        "cn": "懂英语"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "忘れる",
+    "kana": "わすれる",
+    "meaning": "忘记",
+    "level": "N5",
+    "part_of_speech": "他下一",
+    "examples": [
+      {
+        "jp": "電話番号でんわばんごう］を忘れる",
+        "cn": "忘记电话号码）、宿題［しゅくだ い］を忘れる（忘了做作业"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "渡す",
+    "kana": "わたす",
+    "meaning": "交给，交付",
+    "level": "N5",
+    "part_of_speech": "他五",
+    "examples": [
+      {
+        "jp": "物もの］を渡す",
+        "cn": "递东西"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "渡る",
+    "kana": "わたる",
+    "meaning": "渡，过",
+    "level": "N5",
+    "part_of_speech": "自五",
+    "examples": [
+      {
+        "jp": "海うみ］を渡る",
+        "cn": "渡海）、道［みち］を渡る（过马路"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "青い",
+    "kana": "あおい",
+    "meaning": "蓝色的，绿色的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "赤い",
+    "kana": "あかい",
+    "meaning": "红色的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "明るい",
+    "kana": "あかるい",
+    "meaning": "明亮的；快活的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [
+      {
+        "jp": "性格せいかく］が明るい",
+        "cn": "开朗的性格"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪③"
+  },
+  {
+    "word": "暑い",
+    "kana": "あつい",
+    "meaning": "（天）热的，暑热的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [
+      {
+        "jp": "寒さむ］い�",
+        "cn": "寒冷的"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "熱い",
+    "kana": "あつい",
+    "meaning": "热的，烫人的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [
+      {
+        "jp": "熱いお茶ちゃ］",
+        "cn": "热茶"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "厚い",
+    "kana": "あつい",
+    "meaning": "厚的；诚挚的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [
+      {
+        "jp": "厚い本ほん］",
+        "cn": "厚书"
+      },
+      {
+        "jp": "薄うす］い",
+        "cn": "薄的"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "危ない",
+    "kana": "あぶない",
+    "meaning": "危险的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [
+      {
+        "jp": "危ない道みち］",
+        "cn": "危险的道路"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪③"
+  },
+  {
+    "word": "甘い",
+    "kana": "あまい",
+    "meaning": "甜的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [
+      {
+        "jp": "甘い果物くだもの］",
+        "cn": "甜的水果"
+      },
+      {
+        "jp": "気持ちきもち］がいい",
+        "cn": "心情愉快）、病気［びょうき］がよくなる（病情好转"
+      },
+      {
+        "jp": "悪わる］い ",
+        "cn": "坏的，不好的"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪②"
+  },
+  {
+    "word": "忙しい",
+    "kana": "いそがしい",
+    "meaning": "忙碌的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "④"
+  },
+  {
+    "word": "痛い",
+    "kana": "いたい",
+    "meaning": "疼痛的；（内心）痛苦的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [
+      {
+        "jp": "胃い］が痛い",
+        "cn": "胃疼"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "薄い",
+    "kana": "うすい",
+    "meaning": "（薄纸）、味［あじ］が薄い（味道淡）",
+    "level": "N5",
+    "part_of_speech": "かみ",
+    "examples": [
+      {
+        "jp": "厚あつ］い ",
+        "cn": "厚的"
+      },
+      {
+        "jp": "おいしい料理りょうり］",
+        "cn": "好吃的菜"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪②"
+  },
+  {
+    "word": "多い",
+    "kana": "おおい",
+    "meaning": "多的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [
+      {
+        "jp": "日本にほん］は地震じしん］の多い国くに］だ",
+        "cn": "日本是个地震频发的国家"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①②"
+  },
+  {
+    "word": "遅い",
+    "kana": "おそい",
+    "meaning": "慢的，迟缓的；晚的，迟的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [
+      {
+        "jp": "夜よる］遅くまで働はたら］く",
+        "cn": "夜里工作到很晚"
+      },
+      {
+        "jp": "早はや］い ",
+        "cn": "早的"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②⓪"
+  },
+  {
+    "word": "重い",
+    "kana": "おもい",
+    "meaning": "重的，沉重的；（情况、程度等）严重的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [
+      {
+        "jp": "重い石いし］",
+        "cn": "沉重的石头）、心［こころ］が重い（心情沉重"
+      },
+      {
+        "jp": "軽かる］い ",
+        "cn": "轻的；不重要的"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "辛い",
+    "kana": "からい",
+    "meaning": "辣的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "軽い",
+    "kana": "かるい",
+    "meaning": "轻的；不重要的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [
+      {
+        "jp": "軽い荷物にもつ］",
+        "cn": "轻便的行李）、責任［せきにん］が軽い（责任轻"
+      },
+      {
+        "jp": "重おも］い ",
+        "cn": "重的"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "黄色い",
+    "kana": "きいろい",
+    "meaning": "黄色的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "汚い",
+    "kana": "きたない",
+    "meaning": "脏的；肮脏的，卑鄙的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [
+      {
+        "jp": "汚い水みず］",
+        "cn": "脏水"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③"
+  },
+  {
+    "word": "暗い",
+    "kana": "くらい",
+    "meaning": "暗的，昏暗的，黑暗的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [
+      {
+        "jp": "部屋へや］が暗い",
+        "cn": "屋子暗"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "黒い",
+    "kana": "くろい",
+    "meaning": "黑色的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "寒い",
+    "kana": "さむい",
+    "meaning": "寒冷的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "白い",
+    "kana": "しろい",
+    "meaning": "白色的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [
+      {
+        "jp": "白い雲くも］",
+        "cn": "白云"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "少ない",
+    "kana": "すくない",
+    "meaning": "少的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [
+      {
+        "jp": "多おお］い ",
+        "cn": "多的"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③"
+  },
+  {
+    "word": "涼しい",
+    "kana": "すずしい",
+    "meaning": "凉爽的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [
+      {
+        "jp": "涼しい秋あき］",
+        "cn": "凉爽的秋天"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③"
+  },
+  {
+    "word": "狭い",
+    "kana": "せまい",
+    "meaning": "狭窄的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [
+      {
+        "jp": "狭い庭にわ］",
+        "cn": "狭小的院子）、狭い意味［いみ］（狭义"
+      },
+      {
+        "jp": "広ひろ］い ",
+        "cn": "宽阔的；广泛的，广博的"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "高い",
+    "kana": "たかい",
+    "meaning": "高的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [
+      {
+        "jp": "背せ］が高い",
+        "cn": "个子高）、値段［ねだん］が高い（价格高"
+      },
+      {
+        "jp": "低ひく］い ",
+        "cn": "低的"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "正しい",
+    "kana": "ただしい",
+    "meaning": "正确的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [
+      {
+        "jp": "正しい答こた］え",
+        "cn": "正确的回答"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③"
+  },
+  {
+    "word": "楽しい",
+    "kana": "たのしい",
+    "meaning": "愉快的，开心的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [
+      {
+        "jp": "楽しく過す］ごす",
+        "cn": "愉快地度过"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③"
+  },
+  {
+    "word": "近い",
+    "kana": "ちかい",
+    "meaning": "近的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [
+      {
+        "jp": "近い将来しょうらい］",
+        "cn": "不久的将来"
+      },
+      {
+        "jp": "遠とお］い ",
+        "cn": "远的"
+      },
+      {
+        "jp": "つまらない小説しょうせつ］",
+        "cn": "没有意思的小说"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "冷たい",
+    "kana": "つめたい",
+    "meaning": "冷的，凉的；不热情的，冷淡的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [
+      {
+        "jp": "飲み物のみもの］が冷たい",
+        "cn": "饮料很凉）、冷たい反応［はんのう］（反应冷淡"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪③"
+  },
+  {
+    "word": "強い",
+    "kana": "つよい",
+    "meaning": "强的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [
+      {
+        "jp": "強い体からだ］",
+        "cn": "强壮的身体）、意志［いし］が強い（意志坚强"
+      },
+      {
+        "jp": "弱よわ］い ",
+        "cn": "弱的"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "遠い",
+    "kana": "とおい",
+    "meaning": "远的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [
+      {
+        "jp": "会社かいしゃ］は駅えき］から遠い",
+        "cn": "公司离车站很远"
+      },
+      {
+        "jp": "近ちか］い ",
+        "cn": "近的"
+      },
+      {
+        "jp": "お金かね］がない",
+        "cn": "没钱"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "長い",
+    "kana": "ながい",
+    "meaning": "长的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [
+      {
+        "jp": "長い文章ぶんしょう］",
+        "cn": "长文）、長い夜［よる］（长夜"
+      },
+      {
+        "jp": "短みじか］い ",
+        "cn": "短的"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "温い",
+    "kana": "ぬるい",
+    "meaning": "温的，不凉不热的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "早い",
+    "kana": "はやい",
+    "meaning": "早的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [
+      {
+        "jp": "朝あさ］早く起お］きる",
+        "cn": "早晨起得早"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "速い",
+    "kana": "はやい",
+    "meaning": "快的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [
+      {
+        "jp": "足あし］が速い",
+        "cn": "走路快"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "低い",
+    "kana": "ひくい",
+    "meaning": "低的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [
+      {
+        "jp": "背せ］が低い",
+        "cn": "个子矮）、温度［おんど］が低い（温度低"
+      },
+      {
+        "jp": "高たか］い ",
+        "cn": "高的"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "広い",
+    "kana": "ひろい",
+    "meaning": "宽阔的；广泛的，广博的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [
+      {
+        "jp": "広い部屋へや］",
+        "cn": "宽敞的房间）、視野［しや］が広い（视野宽广"
+      },
+      {
+        "jp": "狭せま］い ",
+        "cn": "狭窄的"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "欲しい",
+    "kana": "ほしい",
+    "meaning": "想要得到的；希望发生的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [
+      {
+        "jp": "金かね］がほしい",
+        "cn": "想要钱"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "細い",
+    "kana": "ほそい",
+    "meaning": "细的，纤细的；窄的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [
+      {
+        "jp": "細く切き］る",
+        "cn": "切细）、細い道［みち］（窄道"
+      },
+      {
+        "jp": "太ふと］い ",
+        "cn": "粗的"
+      },
+      {
+        "jp": "まずい料理りょうり］",
+        "cn": "难吃的菜"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "丸い／円い",
+    "kana": "まるい",
+    "meaning": "圆的，呈球形的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [
+      {
+        "jp": "丸いボール",
+        "cn": "圆球）、円い月［つき］（圆月"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪②"
+  },
+  {
+    "word": "短い",
+    "kana": "みじかい",
+    "meaning": "短的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [
+      {
+        "jp": "短い距離きょり］",
+        "cn": "短距离）、短い期間［きかん］（短时期"
+      },
+      {
+        "jp": "長なが］い ",
+        "cn": "长的"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③"
+  },
+  {
+    "word": "難しい",
+    "kana": "むずかしい",
+    "meaning": "难懂的；繁琐的，复杂的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [
+      {
+        "jp": "難しい文章ぶんしょう］",
+        "cn": "难懂的文章"
+      },
+      {
+        "jp": "易やさ］しい ",
+        "cn": "简单的，容易的"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "④⓪"
+  },
+  {
+    "word": "安い",
+    "kana": "やすい",
+    "meaning": "便宜的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [
+      {
+        "jp": "値段ねだん］が安い",
+        "cn": "价格便宜"
+      },
+      {
+        "jp": "高たか］い ",
+        "cn": "贵的"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "弱い",
+    "kana": "よわい",
+    "meaning": "弱的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [
+      {
+        "jp": "弱いチーム",
+        "cn": "弱队）、弱い光［ひかり］（弱光"
+      },
+      {
+        "jp": "強つよ］い ",
+        "cn": "强的"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "若い",
+    "kana": "わかい",
+    "meaning": "年轻的",
+    "level": "N5",
+    "part_of_speech": "イ形",
+    "examples": [
+      {
+        "jp": "若い人ひと］",
+        "cn": "年轻人"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "大きな",
+    "kana": "おおきな",
+    "meaning": "大的",
+    "level": "N5",
+    "part_of_speech": "ナ形",
+    "examples": [
+      {
+        "jp": "大きな音おと］",
+        "cn": "巨响"
+      },
+      {
+        "jp": "小ちい］さな ",
+        "cn": "小的"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "同じ",
+    "kana": "おなじ",
+    "meaning": "相同的，同样的",
+    "level": "N5",
+    "part_of_speech": "ナ形",
+    "examples": [
+      {
+        "jp": "同じ考かんが］え",
+        "cn": "同样的想法"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "嫌いな",
+    "kana": "きらいな",
+    "meaning": "不喜欢的，厌恶的",
+    "level": "N5",
+    "part_of_speech": "ナ形",
+    "examples": [
+      {
+        "jp": "きらいな物もの］",
+        "cn": "不喜欢的东西"
+      },
+      {
+        "jp": "好す］きな ",
+        "cn": "喜欢的"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "綺麗な",
+    "kana": "きれいな",
+    "meaning": "美丽的，漂亮的；干净的",
+    "level": "N5",
+    "part_of_speech": "ナ形",
+    "examples": [
+      {
+        "jp": "きれいな花はな］",
+        "cn": "漂亮的花）、部屋［へや］がきれいだ（房间很整洁"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "結構な",
+    "kana": "けっこうな",
+    "meaning": "め（优美的景色）",
+    "level": "N5",
+    "part_of_speech": "なが",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "元気な",
+    "kana": "げんきな",
+    "meaning": "精力充沛的；硬朗的",
+    "level": "N5",
+    "part_of_speech": "ナ形",
+    "examples": [
+      {
+        "jp": "お元気ですか",
+        "cn": "你过得好吗？"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "静かな",
+    "kana": "しずかな",
+    "meaning": "安静的",
+    "level": "N5",
+    "part_of_speech": "ナ形",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "上手な",
+    "kana": "じょうずな",
+    "meaning": "擅长的",
+    "level": "N5",
+    "part_of_speech": "ナ形",
+    "examples": [
+      {
+        "jp": "彼かれ］は英語えいご］がじょうずだ",
+        "cn": "他擅长英语"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③"
+  },
+  {
+    "word": "丈夫な",
+    "kana": "じょうぶな",
+    "meaning": "健康的，健壮的；结实的，坚固的",
+    "level": "N5",
+    "part_of_speech": "ナ形",
+    "examples": [
+      {
+        "jp": "丈夫な体からだ］",
+        "cn": "健壮的身体）、丈夫な机［つくえ］（结实的桌子"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "好きな",
+    "kana": "すきな",
+    "meaning": "喜欢的",
+    "level": "N5",
+    "part_of_speech": "ナ形",
+    "examples": [
+      {
+        "jp": "好きな学科がっか］",
+        "cn": "喜欢的科目"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "大丈夫な",
+    "kana": "だいじょうぶな",
+    "meaning": "不要紧的，没关系的",
+    "level": "N5",
+    "part_of_speech": "ナ形",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③"
+  },
+  {
+    "word": "大切な",
+    "kana": "たいせつな",
+    "meaning": "（宝贵的资源）",
+    "level": "N5",
+    "part_of_speech": "しげん",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "大変な",
+    "kana": "たいへんな",
+    "meaning": "严重的，糟糕的；够受的，费劲的",
+    "level": "N5",
+    "part_of_speech": "ナ形",
+    "examples": [
+      {
+        "jp": "大変な火事かじ］",
+        "cn": "严重的火灾"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "小さな",
+    "kana": "ちいさな",
+    "meaning": "小的",
+    "level": "N5",
+    "part_of_speech": "ナ形",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "暇な",
+    "kana": "ひまな",
+    "meaning": "闲暇的，空闲的",
+    "level": "N5",
+    "part_of_speech": "ナ形",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "下手な",
+    "kana": "へたな",
+    "meaning": "不擅长的",
+    "level": "N5",
+    "part_of_speech": "ナ形",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "便利な",
+    "kana": "べんりな",
+    "meaning": "便利的，方便的",
+    "level": "N5",
+    "part_of_speech": "ナ形",
+    "examples": [
+      {
+        "jp": "便利な道具どうぐ］",
+        "cn": "好用的工具"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "有名な",
+    "kana": "ゆうめいな",
+    "meaning": "著名的",
+    "level": "N5",
+    "part_of_speech": "ナ形",
+    "examples": [
+      {
+        "jp": "有名な画家がか］",
+        "cn": "知名画家"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "立派な",
+    "kana": "りっぱな",
+    "meaning": "优秀的，出色的，了不起的",
+    "level": "N5",
+    "part_of_speech": "ナ形",
+    "examples": [
+      {
+        "jp": "りっぱな建物たてもの］",
+        "cn": "宏伟的建筑）、りっぱな医者［いしゃ］（出色的医生"
+      },
+      {
+        "jp": "あまりよくない",
+        "cn": "不太好"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "一番",
+    "kana": "いちばん",
+    "meaning": "最，顶",
+    "level": "N5",
+    "part_of_speech": "副",
+    "examples": [
+      {
+        "jp": "一番早はや］い",
+        "cn": "最早"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "一緒に",
+    "kana": "いっしょに",
+    "meaning": "一起，一同",
+    "level": "N5",
+    "part_of_speech": "副",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "大勢",
+    "kana": "おおぜい",
+    "meaning": "很多人",
+    "level": "N5",
+    "part_of_speech": "副",
+    "examples": [
+      {
+        "jp": "きれいに片付かたづ］ける",
+        "cn": "收拾得很整洁"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "③"
+  },
+  {
+    "word": "先に",
+    "kana": "さきに",
+    "meaning": "前，之前",
+    "level": "N5",
+    "part_of_speech": "副",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪①"
+  },
+  {
+    "word": "少し",
+    "kana": "すこし",
+    "meaning": "稍微，些许，一点点",
+    "level": "N5",
+    "part_of_speech": "副",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "②"
+  },
+  {
+    "word": "全然",
+    "kana": "ぜんぜん",
+    "meaning": "（后接否定表达）完全，根本",
+    "level": "N5",
+    "part_of_speech": "副",
+    "examples": [
+      {
+        "jp": "ぜんぜんだめだ",
+        "cn": "根本不行"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "全部",
+    "kana": "ぜんぶ",
+    "meaning": "全部，都",
+    "level": "N5",
+    "part_of_speech": "副",
+    "examples": [],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "大抵",
+    "kana": "たいてい",
+    "meaning": "大约，差不多",
+    "level": "N5",
+    "part_of_speech": "副",
+    "examples": [
+      {
+        "jp": "たいへん忙いそが］しいです",
+        "cn": "非常忙）、たいへんお世話［せわ］にな りました（承蒙您的诸多关照"
+      },
+      {
+        "jp": "たぶんだめでしょう",
+        "cn": "大概不行吧"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "誰か",
+    "kana": "だれか",
+    "meaning": "谁，某人",
+    "level": "N5",
+    "part_of_speech": "副",
+    "examples": [
+      {
+        "jp": "だんだん増ふ］える",
+        "cn": "逐渐增加"
+      },
+      {
+        "jp": "６時ろくじ］ちょうど",
+        "cn": "6点整）、ちょうど出［で］たところ（刚出门"
+      },
+      {
+        "jp": "どうでしたか",
+        "cn": "怎么了？"
+      },
+      {
+        "jp": "お茶ちゃ］をどうぞ",
+        "cn": "请喝茶）、どうぞ座［すわ］ってください（请坐"
+      },
+      {
+        "jp": "どうもありがとう",
+        "cn": "多谢）、どうもすみません（实在对不起"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "①"
+  },
+  {
+    "word": "時々",
+    "kana": "ときどき",
+    "meaning": "有时，偶尔",
+    "level": "N5",
+    "part_of_speech": "副",
+    "examples": [
+      {
+        "jp": "とてもおもしろい",
+        "cn": "非常有趣"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  },
+  {
+    "word": "本当に",
+    "kana": "ほんとうに",
+    "meaning": "真的，实在",
+    "level": "N5",
+    "part_of_speech": "副",
+    "examples": [
+      {
+        "jp": "本当にうれしい",
+        "cn": "真的很高兴）、本当にありがとうございました（真的非常感谢"
+      },
+      {
+        "jp": "またおいでください",
+        "cn": "欢迎再来"
+      },
+      {
+        "jp": "まだ終お］わっていません",
+        "cn": "还没结束"
+      },
+      {
+        "jp": "この道みち］をまっすぐ行い］ってください",
+        "cn": "请沿着这条路直走"
+      },
+      {
+        "jp": "もう終お］わりました",
+        "cn": "已经结束了）、もう一つ［ひとつ］ください（请再给我一个"
+      }
+    ],
+    "collocations": [],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⑤⓪"
+  },
+  {
+    "word": "もう一度",
+    "kana": "もういちど",
+    "meaning": "再一次",
+    "level": "N5",
+    "part_of_speech": "副",
+    "examples": [
+      {
+        "jp": "もっとほしい",
+        "cn": "想要更多"
+      },
+      {
+        "jp": "ゆっくり",
+        "cn": "と）話［はな］す（慢慢地说"
+      },
+      {
+        "jp": "よく忘わす］れる",
+        "cn": "经常忘记）、よく調［しら］べる（仔细调查"
+      },
+      {
+        "jp": "はい、そうです",
+        "cn": "是的"
+      },
+      {
+        "jp": "お薬くすり］",
+        "cn": "药）、お好［す］きなもの（您喜欢的东西）、お寺［てら］（寺庙"
+      },
+      {
+        "jp": "三回さんかい］",
+        "cn": "三次"
+      },
+      {
+        "jp": "中国語ちゅうごくご］",
+        "cn": "汉语）、日本語［にほんご］（日语"
+      },
+      {
+        "jp": "20日はつか］頃",
+        "cn": "二十号前后）、6時［ろくじ］頃（六点左右"
+      },
+      {
+        "jp": "三冊さんさつ］の本ほん］",
+        "cn": "三本书"
+      },
+      {
+        "jp": "中国人ちゅうごくじん］",
+        "cn": "中国人）、日本人［にほんじん］（日本人）、ア メリカ人（美国人"
+      },
+      {
+        "jp": "私わたし］たち",
+        "cn": "我们）、子［こ］どもたち（孩子们"
+      },
+      {
+        "jp": "会議中かいぎちゅう］",
+        "cn": "正在开会"
+      },
+      {
+        "jp": "一度いちど］",
+        "cn": "一次）、二度［にど］（两次"
+      },
+      {
+        "jp": "四万よんまん］人",
+        "cn": "四万人"
+      },
+      {
+        "jp": "３時さんじ］半",
+        "cn": "三点半"
+      },
+      {
+        "jp": "1番いちばん］",
+        "cn": "1号"
+      },
+      {
+        "jp": "5匹ごひき］の子犬こいぬ］",
+        "cn": "五只小狗）、魚3匹［さかなさんびき］（三条鱼"
+      },
+      {
+        "jp": "15分じゅうごふん］",
+        "cn": "十五分钟"
+      },
+      {
+        "jp": "1枚いちまい］の絵え］",
+        "cn": "一幅画）、1枚の着物［きもの］（一件衣服"
+      },
+      {
+        "jp": "花屋はなや］",
+        "cn": "花店）、ケーキ屋（西饼屋"
+      },
+      {
+        "jp": "アパートに住す］む",
+        "cn": "住在公寓里"
+      },
+      {
+        "jp": "エレベーターに乗の］る",
+        "cn": "乘电梯"
+      },
+      {
+        "jp": "エスカレーター",
+        "cn": "自动扶梯"
+      },
+      {
+        "jp": "ギターを弾ひ］く",
+        "cn": "弹吉他"
+      },
+      {
+        "jp": "コピー機き］",
+        "cn": "复印机"
+      },
+      {
+        "jp": "サッカーをする",
+        "cn": "踢足球"
+      },
+      {
+        "jp": "シャワーを浴あ］びる",
+        "cn": "洗淋浴"
+      },
+      {
+        "jp": "スキーをする",
+        "cn": "滑雪"
+      },
+      {
+        "jp": "スケートをする",
+        "cn": "滑冰"
+      },
+      {
+        "jp": "スポーツをする",
+        "cn": "运动，参加体育活动"
+      },
+      {
+        "jp": "ズボンをはく",
+        "cn": "穿裤子"
+      },
+      {
+        "jp": "ダンスをする",
+        "cn": "跳舞"
+      },
+      {
+        "jp": "テレビを見み］る",
+        "cn": "看电视"
+      },
+      {
+        "jp": "ニュースを伝つた］える",
+        "cn": "传播消息"
+      },
+      {
+        "jp": "ネクタイを締し］める",
+        "cn": "系领带"
+      },
+      {
+        "jp": "パーティーを開ひら］く",
+        "cn": "举办派对"
+      },
+      {
+        "jp": "バスで行い］く",
+        "cn": "乘公交车去"
+      },
+      {
+        "jp": "パン屋や］",
+        "cn": "面包店"
+      },
+      {
+        "jp": "ページをめくる",
+        "cn": "翻页"
+      },
+      {
+        "jp": "シングル・ベッド",
+        "cn": "单人床）、ダブル・ベッド（双人床"
+      },
+      {
+        "jp": "ボタンを掛か］ける",
+        "cn": "扣上纽扣"
+      },
+      {
+        "jp": "ホテルを予約よやく］する",
+        "cn": "订旅馆）、ホテルに泊［と］まる（住旅馆"
+      },
+      {
+        "jp": "マッチを擦こす］る",
+        "cn": "划火柴"
+      },
+      {
+        "jp": "ラジオをつける",
+        "cn": "打开收音机）、ラジオを聞［き］く（听广播"
+      }
+    ],
+    "collocations": [
+      "テストを受［う］ける（参加考试）、テストに合格［ごうかく］する（考试"
+    ],
+    "memory_tip": "",
+    "related_grammar": [],
+    "conjugations": {},
+    "source": "N5必背词汇",
+    "accent": "⓪"
+  }
+]

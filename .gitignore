@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+
+# APK (use GitHub Releases)
+*.apk
+
+# Build outputs
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
+android/*.keystore
+android/app/*.keystore
+
+# Expo
+.expo/
+dist/
+web-build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp / build scripts
+parse_*.js
+build_output.txt
+
+# Metro
+.metro-health-check*
+
+# Debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# Native generated
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Env
+.env*.local

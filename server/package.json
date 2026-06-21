@@ -1,0 +1,12 @@
+{
+  "name": "jp-gaokao-learning-engine",
+  "version": "1.0.0",
+  "description": "高考日语学习引擎 + 题库系统 + UI渲染器 — AI-powered Japanese learning app for Chinese Gaokao",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["japanese", "gaokao", "learning", "harmonyos", "exam"],
+  "license": "MIT"
+}
