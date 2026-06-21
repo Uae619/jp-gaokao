@@ -26,6 +26,7 @@ export default function SpellScreen() {
   const [feedback, setFeedback] = useState(null); // null | 'correct' | 'wrong'
   const [showAnswer, setShowAnswer] = useState(false);
   const [score, setScore] = useState({ correct: 0, total: 0 });
+  const [wordIndex, setWordIndex] = useState(0);
   const shakeAnim = useRef(new Animated.Value(0)).current;
   const scaleAnim = useRef(new Animated.Value(1)).current;
   const inputRef = useRef(null);
@@ -33,15 +34,17 @@ export default function SpellScreen() {
   const pool = level === 'all' ? ALL : ALL.filter(w => w.level === level || w.level === level.toUpperCase());
 
   const pickWord = () => {
-    const r = pool[Math.floor(Math.random() * pool.length)];
-    setWord(r);
+    if (pool.length === 0) return;
+    const idx = wordIndex % pool.length;
+    setWord(pool[idx]);
     setInput('');
     setFeedback(null);
     setShowAnswer(false);
     scaleAnim.setValue(1);
   };
 
-  useEffect(() => { pickWord(); }, [level]);
+  useEffect(() => { setWordIndex(0); }, [level]);
+  useEffect(() => { pickWord(); }, [level, wordIndex]);
 
   const checkAnswer = () => {
     if (!word || !input.trim()) return;
@@ -81,7 +84,7 @@ export default function SpellScreen() {
     }
   };
 
-  const nextWord = () => pickWord();
+  const nextWord = () => setWordIndex(i => i + 1);
 
   if (!word) return <View style={[styles.container, { backgroundColor: colors.bg }]} />;
 
