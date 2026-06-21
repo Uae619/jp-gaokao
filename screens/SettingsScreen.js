@@ -167,7 +167,6 @@ export default function SettingsScreen({ navigation }) {
             onPress={() => setEggVisible(true)}
           >
             <Text style={[styles.eggTriggerText, { color: colors.accent }]}>彩蛋</Text>
-            <Text style={[styles.eggTriggerHint, { color: colors.textSecondary }]}>丑橘…不丑…</Text>
           </TouchableOpacity>
         </View>
 
