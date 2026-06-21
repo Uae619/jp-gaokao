@@ -1,11 +1,12 @@
 import React, { useState, useRef, useEffect, useCallback } from 'react';
-import { View, Text, StyleSheet, TouchableOpacity, Animated, Dimensions, TextInput, FlatList } from 'react-native';
+import { View, Text, StyleSheet, TouchableOpacity, Animated, Dimensions, TextInput, FlatList, Vibration } from 'react-native';
 import { useTheme } from '../lib/theme-context';
 import { useFocusEffect } from '@react-navigation/native';
 import { RADIUS, RADIUS_SM, FONT } from '../theme';
 import {
   markWordLearned, toggleFavoriteWord, getWordCardProgress,
   setWordCardProgress, getLearnedWords, getFavoriteWords,
+  getVibrationEnabled,
 } from '../storage';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import n5 from '../data/words_n5.json';
@@ -35,6 +36,7 @@ export default function WordScreen() {
   const [cardIndex, setCardIndex] = useState(0);
   const [learnedSet, setLearnedSet] = useState(new Set());
   const [favSet, setFavSet] = useState(new Set());
+  const [vibEnabled, setVibEnabled] = useState(true);
   // 用 ref 跟踪最新值，避免 effect 重跑时覆盖用户选择
   const modeRef = useRef(mode);
   const levelRef = useRef(level);
@@ -64,6 +66,8 @@ export default function WordScreen() {
       };
     }, [])  // 空依赖：只 focus/blur 时跑
   );
+
+  useEffect(() => { getVibrationEnabled().then(v => setVibEnabled(v)); }, []);
 
   // 级别切换时重新加载已学/收藏状态
   useEffect(() => { loadStatus(); }, [level]);
@@ -114,6 +118,7 @@ export default function WordScreen() {
             const isFav = await toggleFavoriteWord(w);
             setFavSet(prev => { const n = new Set(prev); if (isFav) n.add(w); else n.delete(w); return n; });
           }}
+          vibEnabled={vibEnabled}
           colors={colors} shadows={shadows}
         />
       )}
@@ -123,7 +128,7 @@ export default function WordScreen() {
   );
 }
 
-function CardMode({ words, index, setIndex, level, learnedSet, favSet, onLearned, onToggleFav, colors, shadows }) {
+function CardMode({ words, index, setIndex, level, learnedSet, favSet, onLearned, onToggleFav, vibEnabled, colors, shadows }) {
   const flipAnim = useRef(new Animated.Value(0)).current;
   const [flipped, setFlipped] = useState(false);
   const word = words[index] || words[0];
@@ -133,6 +138,7 @@ function CardMode({ words, index, setIndex, level, learnedSet, favSet, onLearned
   }, [index, level]);
 
   const flipCard = () => {
+    if (vibEnabled) Vibration.vibrate(10);
     Animated.spring(flipAnim, { toValue: flipped ? 0 : 1, friction: 8, tension: 10, useNativeDriver: true }).start();
     setFlipped(!flipped);
   };

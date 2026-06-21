@@ -1,27 +1,38 @@
-// 设置页 — API Key 配置 + 深色模式 + 数据管理
-import React, { useState, useEffect } from 'react';
+// 设置页 — v2.5: 震动开关 + 彩蛋
+import React, { useState, useEffect, useRef } from 'react';
 import {
   View, Text, StyleSheet, ScrollView, TouchableOpacity,
-  TextInput, Switch, Alert,
+  TextInput, Alert, Modal, Image, Dimensions, Vibration,
 } from 'react-native';
 import { useTheme } from '../lib/theme-context';
 import { RADIUS, RADIUS_SM, RADIUS_XS, FONT } from '../theme';
 import {
   getAIConfig, saveAIConfig, getProviders, isAIConfigured,
 } from '../lib/ai-service';
-import { exportAllData, importAllData, clearAllUserData, getFullStats } from '../storage';
+import {
+  exportAllData, clearAllUserData,
+  getVibrationEnabled, setVibrationEnabled,
+} from '../storage';
+
+const { width, height } = Dimensions.get('window');
 
 export default function SettingsScreen({ navigation }) {
   const { colors, shadows, isDark, mode, setThemeMode } = useTheme();
 
-  // AI Config
   const [aiProvider, setAiProvider] = useState('deepseek');
   const [aiApiKey, setAiApiKey] = useState('');
   const [aiModel, setAiModel] = useState('deepseek-chat');
   const [aiConfigured, setAiConfigured] = useState(false);
+  const [vibration, setVibration] = useState(true);
+
+  // 彩蛋
+  const [eggVisible, setEggVisible] = useState(false);
+  const tapCount = useRef(0);
+  const tapTimer = useRef(null);
 
   useEffect(() => {
     loadConfig();
+    getVibrationEnabled().then(v => setVibration(v));
   }, []);
 
   const loadConfig = async () => {
@@ -45,16 +56,36 @@ export default function SettingsScreen({ navigation }) {
     Alert.alert('成功', 'AI 配置已保存');
   };
 
+  const toggleVibration = async (val) => {
+    setVibration(val);
+    await setVibrationEnabled(val);
+  };
+
+  // 彩蛋触发：连续点标题 5 次
+  const onTitleTap = () => {
+    tapCount.current++;
+    if (tapTimer.current) clearTimeout(tapTimer.current);
+    if (tapCount.current >= 5) {
+      tapCount.current = 0;
+      Vibration.vibrate([30, 50, 30, 50, 200]);
+      setEggVisible(true);
+    } else {
+      tapTimer.current = setTimeout(() => { tapCount.current = 0; }, 1500);
+    }
+  };
+
   const providers = getProviders();
   const providerNames = Object.keys(providers);
 
   return (
     <View style={[styles.container, { backgroundColor: colors.bg }]}>
-      <View style={[styles.header, { backgroundColor: colors.headerBg }]}>
-        <Text style={styles.headerTitle}>设置</Text>
-      </View>
+      <TouchableOpacity onPress={onTitleTap} activeOpacity={1}>
+        <View style={[styles.header, { backgroundColor: colors.headerBg }]}>
+          <Text style={styles.headerTitle}>设置</Text>
+        </View>
+      </TouchableOpacity>
       <ScrollView showsVerticalScrollIndicator={false}>
-        {/* 深色模式 */}
+        {/* 外观 */}
         <View style={[styles.section, { backgroundColor: colors.cardBg, ...shadows }]}>
           <Text style={[styles.sectionTitle, { color: colors.text }]}>外观</Text>
           <View style={styles.row}>
@@ -76,6 +107,21 @@ export default function SettingsScreen({ navigation }) {
                 </TouchableOpacity>
               ))}
             </View>
+          </View>
+          {/* 震动开关 */}
+          <View style={[styles.switchRow, { marginTop: 16 }]}>
+            <View style={{ flex: 1 }}>
+              <Text style={[styles.label, { color: colors.text }]}>触感震动</Text>
+              <Text style={[styles.hint, { color: colors.textSecondary }]}>
+                答题反馈、卡片翻转时轻微震动
+              </Text>
+            </View>
+            <TouchableOpacity
+              style={[styles.switchTrack, { backgroundColor: vibration ? colors.primary : colors.border }]}
+              onPress={() => toggleVibration(!vibration)}
+            >
+              <View style={[styles.switchThumb, { alignSelf: vibration ? 'flex-end' : 'flex-start' }]} />
+            </TouchableOpacity>
           </View>
         </View>
 
@@ -137,8 +183,8 @@ export default function SettingsScreen({ navigation }) {
           <TouchableOpacity
             style={[styles.actionBtn, { borderColor: colors.primary }]}
             onPress={async () => {
-              const data = await exportAllData();
-              Alert.alert('导出成功', '数据已准备好，可备份');
+              await exportAllData();
+              Alert.alert('导出成功', '数据已备份到本地存储');
             }}
           >
             <Text style={[styles.actionBtnText, { color: colors.primary }]}>导出学习数据</Text>
@@ -162,8 +208,26 @@ export default function SettingsScreen({ navigation }) {
           </TouchableOpacity>
         </View>
 
-        <View style={{ height: 80 }} />
+        <View style={{ height: 100 }} />
       </ScrollView>
+
+      {/* 彩蛋弹窗 */}
+      <Modal visible={eggVisible} transparent animationType="fade">
+        <TouchableOpacity
+          style={styles.eggOverlay}
+          activeOpacity={1}
+          onPress={() => setEggVisible(false)}
+        >
+          <View style={[styles.eggBox, { backgroundColor: colors.cardBg }]}>
+            <Image
+              source={require('../assets/egg.gif')}
+              style={styles.eggGif}
+              resizeMode="contain"
+            />
+            <Text style={[styles.eggText, { color: colors.text }]}>丑橘…不丑…</Text>
+          </View>
+        </TouchableOpacity>
+      </Modal>
     </View>
   );
 }
@@ -172,10 +236,7 @@ const styles = StyleSheet.create({
   container: { flex: 1 },
   header: { paddingTop: 55, paddingBottom: 20, paddingHorizontal: 20 },
   headerTitle: { fontSize: FONT.xl, fontWeight: '700', color: '#FFF' },
-  section: {
-    marginHorizontal: 16, marginTop: 16, padding: 16,
-    borderRadius: RADIUS_SM,
-  },
+  section: { marginHorizontal: 16, marginTop: 16, padding: 16, borderRadius: RADIUS_SM },
   sectionTitle: { fontSize: FONT.lg, fontWeight: '700', marginBottom: 8 },
   label: { fontSize: FONT.sm, fontWeight: '600', marginBottom: 6 },
   hint: { fontSize: FONT.xs, lineHeight: 20 },
@@ -186,6 +247,15 @@ const styles = StyleSheet.create({
     backgroundColor: 'rgba(0,0,0,0.05)', alignItems: 'center',
   },
   toggleText: { fontSize: FONT.sm, fontWeight: '600' },
+  // 震动开关
+  switchRow: { flexDirection: 'row', alignItems: 'center' },
+  switchTrack: {
+    width: 52, height: 30, borderRadius: 15,
+    justifyContent: 'center', paddingHorizontal: 3,
+  },
+  switchThumb: {
+    width: 24, height: 24, borderRadius: 12, backgroundColor: '#FFF',
+  },
   chipRow: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
   chip: {
     paddingHorizontal: 14, paddingVertical: 8, borderRadius: 20,
@@ -196,12 +266,20 @@ const styles = StyleSheet.create({
     paddingHorizontal: 14, paddingVertical: 12, fontSize: FONT.sm,
     borderRadius: RADIUS_XS, borderWidth: 1,
   },
-  saveBtn: {
-    marginTop: 16, padding: 14, borderRadius: RADIUS_SM, alignItems: 'center',
-  },
+  saveBtn: { marginTop: 16, padding: 14, borderRadius: RADIUS_SM, alignItems: 'center' },
   saveBtnText: { fontSize: FONT.md, fontWeight: '700', color: '#FFF' },
-  actionBtn: {
-    padding: 14, borderRadius: RADIUS_SM, borderWidth: 1.5, alignItems: 'center',
-  },
+  actionBtn: { padding: 14, borderRadius: RADIUS_SM, borderWidth: 1.5, alignItems: 'center' },
   actionBtnText: { fontSize: FONT.sm, fontWeight: '600' },
+  // 彩蛋
+  eggOverlay: {
+    flex: 1, backgroundColor: 'rgba(0,0,0,0.6)',
+    justifyContent: 'center', alignItems: 'center',
+  },
+  eggBox: {
+    width: width * 0.66, height: height * 0.45,
+    borderRadius: RADIUS, padding: 16, alignItems: 'center',
+    justifyContent: 'center',
+  },
+  eggGif: { width: '100%', height: '75%' },
+  eggText: { fontSize: FONT.lg, fontWeight: '700', marginTop: 12 },
 });

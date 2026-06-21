@@ -19,6 +19,7 @@ const KEYS = {
   WRITING_HISTORY: '@jp_gaokao/writing_history',   // 作文记录 [{id, completedAt}]
   PLAN_DATA: '@jp_gaokao/plan_data',               // 学习计划 {type, startDate, currentDay, completedDays}
   CHAT_HISTORY: '@jp_gaokao/chat_history',         // AI 聊天历史 [{id, title, messages, updatedAt}]
+  VIBRATION: '@jp_gaokao/vibration_enabled',       // 震动开关 (boolean)
   APP_VERSION: '@jp_gaokao/app_version',           // App版本号
 };
 
@@ -349,6 +350,17 @@ export async function deleteChatSession(sessionId) {
 
 export async function clearAllChatHistory() {
   await set(KEYS.CHAT_HISTORY, []);
+}
+
+// ─── 震动设置 ───
+
+export async function getVibrationEnabled() {
+  const val = await get(KEYS.VIBRATION, true);
+  return val !== false; // 默认开启
+}
+
+export async function setVibrationEnabled(enabled) {
+  await set(KEYS.VIBRATION, !!enabled);
 }
 
 // ─── 版本管理 ───
