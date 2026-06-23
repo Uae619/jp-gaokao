@@ -49,3 +49,4 @@ yarn-error.*
 
 # Env
 .env*.local
+eggrolls.apkg
